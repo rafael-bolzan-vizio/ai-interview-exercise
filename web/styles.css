@@ -82,7 +82,6 @@ kbd {
 }
 .channel .number { color: var(--muted); font-variant-numeric: tabular-nums; }
 .channel .name { font-weight: 600; }
-.channel .star { color: var(--accent); }
 .row.focused-row .channel { background: var(--surface-2); }
 
 .programs { position: relative; flex: 1; }
@@ -152,7 +151,6 @@ kbd {
   font-size: 15px;
   cursor: pointer;
 }
-.tv-button.active { color: var(--accent); }
 .tv-button.focused { border-color: var(--accent); background: #2a3550; }
 
 .menu-panel { width: 720px; padding: 24px 0; }
@@ -170,21 +168,9 @@ kbd {
 .menu-row.focused { background: #2a3550; border-left-color: var(--accent); }
 .menu-label { flex: 1; }
 .menu-value { display: flex; align-items: center; gap: 12px; color: var(--muted); min-width: 260px; justify-content: flex-end; }
-.menu-value.muted { min-width: 0; font-size: 14px; }
 .menu-row.focused .menu-value { color: var(--text); }
 .menu-row.focused .value-text { color: var(--accent); font-weight: 700; }
 .chevron { color: var(--muted); font-size: 22px; visibility: hidden; }
 .menu-row.focused .chevron { visibility: visible; color: var(--accent); }
-.checkbox {
-  width: 22px;
-  height: 22px;
-  border: 2px solid var(--muted);
-  border-radius: 4px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 14px;
-}
-.checkbox.checked { background: var(--accent); border-color: var(--accent); color: #111; }
 .menu-panel .error, .menu-panel .panel-footer { padding: 0 32px; }
 .error { color: #ff8a95; margin-top: 8px; }

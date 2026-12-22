@@ -16,12 +16,8 @@ def build_guide(channels, templates, settings, now, start=None, hours=3):
     def label(ts):
         return format_time(ts, settings["utc_offset_hours"], settings["clock_format"])
 
-    favorites = set(settings["favorites"])
     rows = []
     for channel in channels:
-        is_favorite = channel["id"] in favorites
-        if settings["favorites_only"] and not is_favorite:
-            continue
         programs = []
         for p in programs_in_window(templates.get(channel["id"], []), start, end):
             locked = is_locked(p["rating"], settings["max_rating"])
@@ -41,7 +37,6 @@ def build_guide(channels, templates, settings, now, start=None, hours=3):
             "id": channel["id"],
             "number": channel["number"],
             "name": channel["name"],
-            "favorite": is_favorite,
             "programs": programs,
         })
 

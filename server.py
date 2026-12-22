@@ -23,7 +23,7 @@ class App:
     def __init__(self, settings_path=ROOT / "settings.json", clock=time.time, log_requests=True):
         self.channels = load_channels()
         self.templates = load_templates()
-        self.settings = SettingsStore(settings_path, [c["id"] for c in self.channels])
+        self.settings = SettingsStore(settings_path)
         self.clock = clock
         self.log_requests = log_requests
 

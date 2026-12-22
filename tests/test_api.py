@@ -68,17 +68,17 @@ class ApiTest(unittest.TestCase):
         self.assertEqual(channels[0]["number"], 101)
 
     def test_settings_roundtrip(self):
-        status, _, _ = self.request("/api/settings", "PUT", {"clock_format": "24h", "favorites": ["movie-vault"]})
+        status, _, _ = self.request("/api/settings", "PUT", {"clock_format": "24h", "utc_offset_hours": 2})
         self.assertEqual(status, 200)
         status, s = self.get_json("/api/settings")
         self.assertEqual(s["clock_format"], "24h")
-        self.assertEqual(s["favorites"], ["movie-vault"])
+        self.assertEqual(s["utc_offset_hours"], 2)
 
     def test_settings_partial_update_keeps_other_settings(self):
-        self.request("/api/settings", "PUT", {"favorites": ["movie-vault"], "max_rating": "TV-PG"})
+        self.request("/api/settings", "PUT", {"utc_offset_hours": 2, "max_rating": "TV-PG"})
         self.request("/api/settings", "PUT", {"clock_format": "24h"})
         _, s = self.get_json("/api/settings")
-        self.assertEqual(s["favorites"], ["movie-vault"])
+        self.assertEqual(s["utc_offset_hours"], 2)
         self.assertEqual(s["max_rating"], "TV-PG")
 
     def test_settings_validation_error(self):

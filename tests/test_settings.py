@@ -5,18 +5,10 @@ from pathlib import Path
 
 from guide.settings import SettingsError, SettingsStore, default_settings, merge, validate
 
-CHANNELS = {"freeview-news", "sports-zone", "movie-vault"}
-
-
 class ValidateTest(unittest.TestCase):
     def test_valid_patch(self):
-        patch = {"clock_format": "24h", "utc_offset_hours": -3.5, "max_rating": "TV-14",
-                 "favorites": ["sports-zone"], "favorites_only": True}
-        self.assertEqual(validate(patch, CHANNELS), patch)
-
-    def test_favorites_deduplicated_in_order(self):
-        clean = validate({"favorites": ["movie-vault", "sports-zone", "movie-vault"]}, CHANNELS)
-        self.assertEqual(clean["favorites"], ["movie-vault", "sports-zone"])
+        patch = {"clock_format": "24h", "utc_offset_hours": -3.5, "max_rating": "TV-14"}
+        self.assertEqual(validate(patch), patch)
 
     def test_rejects_invalid_values(self):
         bad = [
@@ -26,18 +18,15 @@ class ValidateTest(unittest.TestCase):
             {"utc_offset_hours": "3"},
             {"utc_offset_hours": True},
             {"max_rating": "R"},
-            {"favorites": "sports-zone"},
-            {"favorites": ["no-such-channel"]},
-            {"favorites_only": "yes"},
             {"volume": 11},
         ]
         for patch in bad:
             with self.subTest(patch=patch), self.assertRaises(SettingsError):
-                validate(patch, CHANNELS)
+                validate(patch)
 
     def test_rejects_non_object(self):
         with self.assertRaises(SettingsError):
-            validate(["clock_format"], CHANNELS)
+            validate(["clock_format"])
 
 
 class MergeTest(unittest.TestCase):
@@ -51,7 +40,7 @@ class SettingsStoreTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.path = Path(self.tmp.name) / "settings.json"
-        self.store = SettingsStore(self.path, CHANNELS)
+        self.store = SettingsStore(self.path)
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -62,7 +51,7 @@ class SettingsStoreTest(unittest.TestCase):
 
     def test_update_persists(self):
         self.store.update({"clock_format": "24h"})
-        reloaded = SettingsStore(self.path, CHANNELS).load()
+        reloaded = SettingsStore(self.path).load()
         self.assertEqual(reloaded["clock_format"], "24h")
 
     def test_invalid_update_does_not_write(self):
@@ -75,8 +64,8 @@ class SettingsStoreTest(unittest.TestCase):
         self.assertEqual(self.store.load(), default_settings())
 
     def test_file_is_valid_json(self):
-        self.store.update({"favorites": ["movie-vault"]})
-        self.assertEqual(json.loads(self.path.read_text())["favorites"], ["movie-vault"])
+        self.store.update({"max_rating": "TV-PG"})
+        self.assertEqual(json.loads(self.path.read_text())["max_rating"], "TV-PG")
 
 
 if __name__ == "__main__":

@@ -13,17 +13,15 @@ const RATING_OPTIONS = [
   ["TV-MA", "TV-MA (no restriction)"],
 ];
 
-// Settings menu rows. Left/Right cycles `options`; Enter opens a `submenu` or runs an `action`.
+// Settings menu rows. Left/Right cycles `options`; Enter runs an `action`.
 const SETTINGS_ROWS = [
   { key: "clock_format", label: "Clock format", options: [["12h", "12-hour"], ["24h", "24-hour"]] },
   { key: "utc_offset_hours", label: "Time zone", options: timeZoneOptions() },
   { key: "max_rating", label: "Parental control", options: RATING_OPTIONS },
-  { key: "favorites_only", label: "Show favorites only", options: [[false, "Off"], [true, "On"]] },
-  { key: "favorites", label: "Favorite channels", submenu: "favorites" },
   { key: "back", label: "Back", action: "close" },
 ];
 
-const TOPBAR_ACTIONS = ["favorites-only", "settings"];
+const TOPBAR_ACTIONS = ["settings"];
 
 const state = {
   guide: null,
@@ -32,10 +30,9 @@ const state = {
   start: null,       // epoch seconds of the left edge; null = follow "now"
   row: 0,
   col: 0,
-  zone: "guide",     // "guide" | "topbar" | "details" | "settings" | "favorites"
-  topIndex: 1,
+  zone: "guide",     // "guide" | "topbar" | "details" | "settings"
+  topIndex: 0,
   settingsIndex: 0,
-  favIndex: 0,
 };
 
 const $ = (id) => document.getElementById(id);
@@ -188,7 +185,7 @@ function render() {
   grid.append(timeline);
 
   if (g.channels.length === 0) {
-    grid.append(el("div", "loading", "No channels to show. Add favorites or turn off \"Favorites only\"."));
+    grid.append(el("div", "loading", "No channels to show."));
   }
 
   const guideFocused = state.zone === "guide";
@@ -196,7 +193,6 @@ function render() {
     const row = el("div", guideFocused && rowIndex === state.row ? "row focused-row" : "row");
     const info = el("div", "channel");
     info.append(el("span", "number", channel.number), el("span", "name", channel.name));
-    if (channel.favorite) info.append(el("span", "star", "\u2605"));
     row.append(info);
 
     const lane = el("div", "programs");
@@ -237,9 +233,6 @@ function render() {
 }
 
 function renderTopbar() {
-  const on = state.settings && state.settings.favorites_only;
-  $("btn-favorites-only").textContent = `\u2605 Favorites only: ${on ? "On" : "Off"}`;
-  $("btn-favorites-only").classList.toggle("active", !!on);
   document.querySelectorAll("#topbar-buttons .tv-button").forEach((button, i) => {
     button.classList.toggle("focused", state.zone === "topbar" && i === state.topIndex);
   });
@@ -250,7 +243,6 @@ function renderTopbar() {
 async function activateTopbar() {
   const action = TOPBAR_ACTIONS[state.topIndex];
   if (action === "settings") return openSettings();
-  if (action === "favorites-only") return applySetting("favorites_only", !state.settings.favorites_only);
 }
 
 // ---------- Details ----------
@@ -293,9 +285,6 @@ function renderSettings() {
       const value = el("span", "menu-value");
       value.append(el("span", "chevron", "\u2039"), el("span", "value-text", settingValueLabel(row)), el("span", "chevron", "\u203a"));
       li.append(value);
-    } else if (row.submenu) {
-      const count = state.settings.favorites.length;
-      li.append(el("span", "menu-value", `${count} selected  \u203a`));
     }
     li.addEventListener("click", () => {
       state.settingsIndex = i;
@@ -317,13 +306,12 @@ async function changeSetting(delta) {
 async function activateSettingsRow() {
   const row = SETTINGS_ROWS[state.settingsIndex];
   if (row.action === "close") return closeOverlay();
-  if (row.submenu === "favorites") return openFavorites();
   if (row.options) return changeSetting(1);
 }
 
 // Applies one setting immediately, like a TV does.
 async function applySetting(key, value) {
-  const errorBox = $(state.zone === "favorites" ? "favorites-error" : "settings-error");
+  const errorBox = $("settings-error");
   try {
     await saveSettings({ [key]: value });
     errorBox.classList.add("hidden");
@@ -332,43 +320,7 @@ async function applySetting(key, value) {
     errorBox.classList.remove("hidden");
   }
   if (state.zone === "settings") renderSettings();
-  if (state.zone === "favorites") renderFavorites();
   await loadGuide();
-}
-
-// ---------- Favorites sub-menu ----------
-
-function openFavorites() {
-  state.favIndex = 0;
-  renderFavorites();
-  openOverlay("favorites");
-}
-
-function renderFavorites() {
-  const favorites = state.settings.favorites;
-  const items = state.channels.map((c, i) => {
-    const checked = favorites.includes(c.id);
-    const li = el("li", "menu-row" + (i === state.favIndex ? " focused" : ""));
-    li.append(el("span", "checkbox" + (checked ? " checked" : ""), checked ? "\u2714" : ""));
-    li.append(el("span", "menu-label", `${c.number}  ${c.name}`));
-    li.append(el("span", "menu-value muted", c.genre));
-    li.addEventListener("click", () => {
-      state.favIndex = i;
-      toggleFavoriteChannel(c.id);
-    });
-    return li;
-  });
-  $("favorites-menu").replaceChildren(...items);
-  const focused = document.querySelector("#favorites-menu .focused");
-  if (focused) focused.scrollIntoView({ block: "nearest" });
-}
-
-async function toggleFavoriteChannel(channelId) {
-  const current = state.settings.favorites;
-  const favorites = current.includes(channelId)
-    ? current.filter((id) => id !== channelId)
-    : [...current, channelId];
-  await applySetting("favorites", favorites);
 }
 
 // ---------- Overlays ----------
@@ -382,12 +334,7 @@ function openOverlay(name) {
 function closeOverlay() {
   const current = state.zone;
   $(current).classList.add("hidden");
-  if (current === "favorites") {
-    state.zone = "settings";
-    renderSettings();
-  } else {
-    state.zone = current === "settings" ? "topbar" : "guide";
-  }
+  state.zone = current === "settings" ? "topbar" : "guide";
   render();
 }
 
@@ -417,13 +364,6 @@ const KEYMAP = {
     ArrowLeft: () => changeSetting(-1),
     ArrowRight: () => changeSetting(1),
     Enter: activateSettingsRow,
-    Escape: closeOverlay,
-    Backspace: closeOverlay,
-  },
-  favorites: {
-    ArrowUp: () => { state.favIndex = Math.max(0, state.favIndex - 1); renderFavorites(); },
-    ArrowDown: () => { state.favIndex = Math.min(state.channels.length - 1, state.favIndex + 1); renderFavorites(); },
-    Enter: () => toggleFavoriteChannel(state.channels[state.favIndex].id),
     Escape: closeOverlay,
     Backspace: closeOverlay,
   },

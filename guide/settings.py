@@ -25,12 +25,10 @@ def default_settings():
         "clock_format": "12h",
         "utc_offset_hours": system_utc_offset_hours(),
         "max_rating": "TV-MA",
-        "favorites": [],
-        "favorites_only": False,
     }
 
 
-def validate(patch, channel_ids):
+def validate(patch):
     """Validate a partial settings update. Returns a normalized copy."""
     if not isinstance(patch, dict):
         raise SettingsError("settings must be a JSON object")
@@ -54,16 +52,6 @@ def validate(patch, channel_ids):
         elif key == "max_rating":
             if value not in RATINGS:
                 raise SettingsError(f"max_rating must be one of {RATINGS}")
-        elif key == "favorites":
-            if not isinstance(value, list) or not all(isinstance(v, str) for v in value):
-                raise SettingsError("favorites must be a list of channel ids")
-            missing = [v for v in value if v not in channel_ids]
-            if missing:
-                raise SettingsError(f"unknown channel id(s): {', '.join(missing)}")
-            value = list(dict.fromkeys(value))
-        elif key == "favorites_only":
-            if not isinstance(value, bool):
-                raise SettingsError("favorites_only must be true or false")
         clean[key] = value
     return clean
 
@@ -78,9 +66,8 @@ def merge(current, patch):
 class SettingsStore:
     """Settings persisted as a JSON file."""
 
-    def __init__(self, path, channel_ids):
+    def __init__(self, path):
         self.path = Path(path)
-        self.channel_ids = set(channel_ids)
 
     def load(self):
         settings = default_settings()
@@ -88,13 +75,13 @@ class SettingsStore:
             return settings
         try:
             saved = json.loads(self.path.read_text())
-            return merge(settings, validate(saved, self.channel_ids))
+            return merge(settings, validate(saved))
         except (ValueError, SettingsError):
             # A corrupt or outdated file must never brick the guide.
             return settings
 
     def update(self, patch):
-        settings = merge(self.load(), validate(patch, self.channel_ids))
+        settings = merge(self.load(), validate(patch))
         self._write(settings)
         return settings
 

@@ -15,8 +15,7 @@ TEMPLATES = {
 
 
 def settings(**overrides):
-    base = {"clock_format": "24h", "utc_offset_hours": 0, "max_rating": "TV-MA",
-            "favorites": [], "favorites_only": False}
+    base = {"clock_format": "24h", "utc_offset_hours": 0, "max_rating": "TV-MA"}
     base.update(overrides)
     return base
 
@@ -65,15 +64,6 @@ class BuildGuideTest(unittest.TestCase):
         heist = g["channels"][1]["programs"][0]
         self.assertFalse(heist["locked"])
         self.assertEqual(heist["title"], "Heist")
-
-    def test_favorites_only(self):
-        g = build_guide(CHANNELS, TEMPLATES, settings(favorites=["movies"], favorites_only=True), EPOCH)
-        self.assertEqual([c["id"] for c in g["channels"]], ["movies"])
-        self.assertTrue(g["channels"][0]["favorite"])
-
-    def test_favorites_marked_without_filter(self):
-        g = build_guide(CHANNELS, TEMPLATES, settings(favorites=["movies"]), EPOCH)
-        self.assertEqual([c["favorite"] for c in g["channels"]], [False, True])
 
 
 if __name__ == "__main__":

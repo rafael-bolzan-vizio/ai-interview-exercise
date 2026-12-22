@@ -1,6 +1,6 @@
 # FreeView TV Guide
 
-A small free-streaming TV guide, similar to a smart-TV live channel guide: a channel/time grid you navigate with the arrow keys, program details, favorites, parental control and display settings.
+A small free-streaming TV guide, similar to a smart-TV live channel guide: a channel/time grid you navigate with the arrow keys, program details, parental control and display settings.
 
 **Using AI tools (Copilot, ChatGPT, Claude, ...) is expected and encouraged.** Please think out loud: tell us what you ask the AI, why, and how you verify its answers.
 
@@ -24,10 +24,10 @@ Everything is driven with the keyboard, like a TV remote:
 | Key | Action |
 |---|---|
 | Arrow keys | Move focus. Left/Right at the edge scrolls the guide in time; Up from the first row moves to the top-bar buttons |
-| Enter | Open program details / activate a button / open a sub-menu |
+| Enter | Open program details / activate a button |
 | Esc (or Backspace) | Back / close |
 
-Top-bar buttons: **Favorites only** (toggle) and **Settings**. In Settings, Up/Down picks a row, Left/Right changes its value (applied immediately), Enter opens **Favorite channels** where Enter toggles a channel.
+The top-bar **Settings** button opens a TV-style menu: Up/Down picks a row, Left/Right changes its value (applied immediately).
 
 Settings are saved to `settings.json` (git-ignored). Delete it to reset to defaults.
 
@@ -60,7 +60,7 @@ tests/                  unittest suites (logic + HTTP API)
 ### Data flow
 
 1. The browser calls `GET /api/guide?start=<epoch>&hours=3`.
-2. `guide.build_guide` expands each channel's schedule for that window, applies the user's settings (time format, time zone, parental lock, favorites filter) and returns ready-to-render rows.
+2. `guide.build_guide` expands each channel's schedule for that window, applies the user's settings (time format, time zone, parental lock) and returns ready-to-render rows.
 3. `web/app.js` draws the grid and handles navigation. Each settings change is sent as a partial `PUT /api/settings` and the guide is reloaded.
 
 ### API
@@ -79,5 +79,3 @@ tests/                  unittest suites (logic + HTTP API)
 | `clock_format` | `"12h"` or `"24h"` |
 | `utc_offset_hours` | -12 to 14, in 0.5 steps |
 | `max_rating` | `TV-Y`, `TV-G`, `TV-PG`, `TV-14`, `TV-MA` (programs above it are locked) |
-| `favorites` | list of channel ids |
-| `favorites_only` | `true` / `false` |
