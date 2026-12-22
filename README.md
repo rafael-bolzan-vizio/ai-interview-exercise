@@ -91,7 +91,11 @@ guide/
   settings.py             settings defaults, validation, merge, JSON persistence
   thumbs.py               generated placeholder thumbnails (PNG, stdlib only)
 data/
-  epg.json                simulated backend response (the EPG contract)
+  epg.json                simulated backend response (the EPG contract, v1)
+  epg-v2.json             next contract version (adds categories), see docs/feature-channel-categories.md
+docs/
+  feature-channel-categories.md   product brief: Channel Categories & Favorites (+ images/, .pdf)
+  bug-tickets.pdf                 open bug tickets FV-207 and FV-212
 web/
   index.html              page skeleton: top bar, focused-program panel, grid, details + settings overlays
   app.js                  rendering, focus zones and key map, API calls
