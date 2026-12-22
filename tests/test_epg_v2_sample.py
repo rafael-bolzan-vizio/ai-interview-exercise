@@ -9,7 +9,7 @@ from pathlib import Path
 
 from guide.epg import parse_iso_utc
 
-SAMPLE = Path(__file__).resolve().parent.parent / "data" / "epg-v2.json"
+SAMPLE = Path(__file__).resolve().parent.parent / "docs" / "epg-v2.json"
 
 
 class EpgV2SampleTest(unittest.TestCase):
