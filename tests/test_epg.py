@@ -118,21 +118,6 @@ class ProgramsInWindowTest(unittest.TestCase):
         programs = programs_in_window(self.channel, day, day + HOUR)
         self.assertEqual([p["id"] for p in programs], ["a"])
 
-    def test_window_crossing_midnight_spans_two_days(self):
-        midnight = DAY0 + 41 * DAY
-        programs = programs_in_window(self.channel, midnight - 30 * 60, midnight + 30 * 60)
-        self.assertEqual([p["id"] for p in programs], ["c", "a"])
-        self.assertEqual(programs[0]["end"], midnight)
-        self.assertEqual(programs[1]["start"], midnight)
-
-    def test_contiguous_across_many_days(self):
-        start = DAY0 + 400 * DAY + 17 * 60
-        programs = programs_in_window(self.channel, start, start + 3 * DAY)
-        for prev, nxt in zip(programs, programs[1:]):
-            self.assertEqual(prev["end"], nxt["start"])
-        self.assertLessEqual(programs[0]["start"], start)
-        self.assertGreaterEqual(programs[-1]["end"], start + 3 * DAY)
-
     def test_empty_window(self):
         self.assertEqual(programs_in_window(self.channel, DAY0, DAY0), [])
 

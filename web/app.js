@@ -223,7 +223,7 @@ function render() {
 
   if (g.now >= g.start && g.now < g.end) {
     const line = el("div", "now-line");
-    line.style.left = `calc(var(--channel-col) + ${px(g.now - g.start)})`;
+    line.style.left = px(g.now - g.start);
     grid.append(line);
   }
 

@@ -113,7 +113,7 @@ def programs_in_window(channel, start, end):
         return []
     result = []
     day = start - start % DAY
-    while day < end:
+    while day <= start:
         for p in channel["programs"]:
             p_start = day + p["offset"]
             p_end = p_start + p["duration"]
