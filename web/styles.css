@@ -142,19 +142,49 @@ kbd {
 .badge { border: 1px solid #3a4560; border-radius: 4px; padding: 2px 8px; font-size: 12px; }
 .badge.live { background: var(--live); border-color: var(--live); color: white; }
 
-.settings-panel fieldset { border: 1px solid #2a3248; border-radius: 8px; margin: 0 0 16px; padding: 12px 16px; }
-.settings-panel label { display: block; margin: 6px 0; }
-.settings-panel .field { margin-bottom: 16px; }
-.settings-panel select { display: block; margin-top: 6px; padding: 6px; min-width: 260px; }
-.favorites { display: grid; grid-template-columns: 1fr 1fr; margin-top: 8px; }
-.settings-panel button {
-  padding: 8px 20px;
-  border: 0;
-  border-radius: 6px;
-  background: var(--accent);
-  color: #111;
-  font-weight: 700;
+.topbar-buttons { display: flex; gap: 12px; }
+.tv-button {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 15px;
   cursor: pointer;
 }
-.settings-panel button[type="button"] { background: var(--surface-2); color: var(--text); }
+.tv-button.active { color: var(--accent); }
+.tv-button.focused { border-color: var(--accent); background: #2a3550; }
+
+.menu-panel { width: 720px; padding: 24px 0; }
+.menu-panel h2 { padding: 0 32px; }
+.menu { list-style: none; margin: 0; padding: 0; max-height: 60vh; overflow: auto; }
+.menu-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 32px;
+  font-size: 18px;
+  border-left: 4px solid transparent;
+  cursor: pointer;
+}
+.menu-row.focused { background: #2a3550; border-left-color: var(--accent); }
+.menu-label { flex: 1; }
+.menu-value { display: flex; align-items: center; gap: 12px; color: var(--muted); min-width: 260px; justify-content: flex-end; }
+.menu-value.muted { min-width: 0; font-size: 14px; }
+.menu-row.focused .menu-value { color: var(--text); }
+.menu-row.focused .value-text { color: var(--accent); font-weight: 700; }
+.chevron { color: var(--muted); font-size: 22px; visibility: hidden; }
+.menu-row.focused .chevron { visibility: visible; color: var(--accent); }
+.checkbox {
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--muted);
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+.checkbox.checked { background: var(--accent); border-color: var(--accent); color: #111; }
+.menu-panel .error, .menu-panel .panel-footer { padding: 0 32px; }
 .error { color: #ff8a95; margin-top: 8px; }

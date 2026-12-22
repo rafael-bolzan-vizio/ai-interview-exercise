@@ -11,11 +11,13 @@
     <div class="brand">Free<span>View</span></div>
     <div class="hints">
       <span><kbd>&larr;&uarr;&darr;&rarr;</kbd> Navigate</span>
-      <span><kbd>Enter</kbd> Details</span>
-      <span><kbd>F</kbd> Favorite</span>
-      <span><kbd>S</kbd> Settings</span>
+      <span><kbd>Enter</kbd> Select</span>
       <span><kbd>Esc</kbd> Back</span>
     </div>
+    <nav class="topbar-buttons" id="topbar-buttons" aria-label="Guide actions">
+      <button type="button" class="tv-button" data-action="favorites-only" id="btn-favorites-only">&#9733; Favorites only: Off</button>
+      <button type="button" class="tv-button" data-action="settings" id="btn-settings">&#9881; Settings</button>
+    </nav>
     <div class="clock" id="clock">--:--</div>
   </header>
 
@@ -41,42 +43,21 @@
   </div>
 
   <div class="overlay hidden" id="settings" role="dialog" aria-modal="true" aria-labelledby="settings-title">
-    <form class="panel settings-panel" id="settings-form">
+    <div class="panel menu-panel">
       <h2 id="settings-title">Settings</h2>
-
-      <fieldset>
-        <legend>Clock format</legend>
-        <label><input type="radio" name="clock_format" value="12h"> 12-hour</label>
-        <label><input type="radio" name="clock_format" value="24h"> 24-hour</label>
-      </fieldset>
-
-      <label class="field">Time zone (UTC offset)
-        <select name="utc_offset_hours" id="tz-select"></select>
-      </label>
-
-      <label class="field">Parental control &mdash; maximum rating
-        <select name="max_rating">
-          <option value="TV-Y">TV-Y (all children)</option>
-          <option value="TV-G">TV-G (general audience)</option>
-          <option value="TV-PG">TV-PG (parental guidance)</option>
-          <option value="TV-14">TV-14 (14 and older)</option>
-          <option value="TV-MA">TV-MA (no restriction)</option>
-        </select>
-      </label>
-
-      <fieldset>
-        <legend>Favorite channels</legend>
-        <label><input type="checkbox" name="favorites_only"> Show favorites only</label>
-        <div class="favorites" id="favorites-list"></div>
-      </fieldset>
-
+      <ul class="menu" id="settings-menu"></ul>
       <div class="error hidden" id="settings-error"></div>
+      <div class="panel-footer"><kbd>&uarr;&darr;</kbd> Choose <kbd>&larr;&rarr;</kbd> Change <kbd>Enter</kbd> Open <kbd>Esc</kbd> Back</div>
+    </div>
+  </div>
 
-      <div class="panel-footer">
-        <button type="submit">Save</button>
-        <button type="button" id="settings-cancel">Cancel</button>
-      </div>
-    </form>
+  <div class="overlay hidden" id="favorites" role="dialog" aria-modal="true" aria-labelledby="favorites-title">
+    <div class="panel menu-panel">
+      <h2 id="favorites-title">Favorite channels</h2>
+      <ul class="menu" id="favorites-menu"></ul>
+      <div class="error hidden" id="favorites-error"></div>
+      <div class="panel-footer"><kbd>&uarr;&darr;</kbd> Choose <kbd>Enter</kbd> Toggle <kbd>Esc</kbd> Back</div>
+    </div>
   </div>
 
   <script src="/app.js"></script>

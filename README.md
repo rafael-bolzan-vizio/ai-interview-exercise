@@ -19,13 +19,15 @@ python3 server.py
 
 Open http://localhost:8000.
 
+Everything is driven with the keyboard, like a TV remote:
+
 | Key | Action |
 |---|---|
-| Arrow keys | Move focus (left/right at the edge scrolls the guide in time) |
-| Enter | Program details |
-| F | Toggle favorite on the focused channel |
-| S | Settings |
-| Esc | Back / close |
+| Arrow keys | Move focus. Left/Right at the edge scrolls the guide in time; Up from the first row moves to the top-bar buttons |
+| Enter | Open program details / activate a button / open a sub-menu |
+| Esc (or Backspace) | Back / close |
+
+Top-bar buttons: **Favorites only** (toggle) and **Settings**. In Settings, Up/Down picks a row, Left/Right changes its value (applied immediately), Enter opens **Favorite channels** where Enter toggles a channel.
 
 Settings are saved to `settings.json` (git-ignored). Delete it to reset to defaults.
 
@@ -50,7 +52,7 @@ data/
   schedule.json         per-channel looping schedule template
 web/
   index.html            page layout, details + settings panels
-  app.js                rendering, focus/navigation, API calls
+  app.js                rendering, focus zones (guide / top bar / menus), API calls
   styles.css            TV-style look
 tests/                  unittest suites (logic + HTTP API)
 ```
@@ -59,7 +61,7 @@ tests/                  unittest suites (logic + HTTP API)
 
 1. The browser calls `GET /api/guide?start=<epoch>&hours=3`.
 2. `guide.build_guide` expands each channel's schedule for that window, applies the user's settings (time format, time zone, parental lock, favorites filter) and returns ready-to-render rows.
-3. `web/app.js` draws the grid and handles navigation. Settings changes are sent with `PUT /api/settings` and the guide is reloaded.
+3. `web/app.js` draws the grid and handles navigation. Each settings change is sent as a partial `PUT /api/settings` and the guide is reloaded.
 
 ### API
 
