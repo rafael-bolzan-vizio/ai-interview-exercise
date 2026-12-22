@@ -1,14 +1,14 @@
 """Builds the guide view model returned by GET /api/guide."""
 
 from guide.parental import is_locked
-from guide.schedule import is_airing, programs_in_window
+from guide.epg import is_airing, programs_in_window
 from guide.timefmt import SLOT_SECONDS, floor_to_slot, format_time
 
 MIN_HOURS, MAX_HOURS = 1, 6
 LOCKED_TITLE = "Locked"
 
 
-def build_guide(channels, templates, settings, now, start=None, hours=3):
+def build_guide(channels, settings, now, start=None, hours=3):
     hours = max(MIN_HOURS, min(MAX_HOURS, int(hours)))
     start = floor_to_slot(now if start is None else int(start))
     end = start + hours * 3600
@@ -19,9 +19,10 @@ def build_guide(channels, templates, settings, now, start=None, hours=3):
     rows = []
     for channel in channels:
         programs = []
-        for p in programs_in_window(templates.get(channel["id"], []), start, end):
+        for p in programs_in_window(channel, start, end):
             locked = is_locked(p["rating"], settings["max_rating"])
             programs.append({
+                "id": p["id"],
                 "title": LOCKED_TITLE if locked else p["title"],
                 "description": "" if locked else p["description"],
                 "rating": p["rating"],

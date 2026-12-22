@@ -1,0 +1,2916 @@
+{
+  "version": 1,
+  "generated_at": "2026-01-05T00:00:00Z",
+  "channels": [
+    {
+      "id": "freeview-news",
+      "number": 101,
+      "name": "FreeView News",
+      "genre": "News",
+      "logo": "/logos/freeview-news.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "freeview-news-0000",
+          "title": "Headlines",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T01:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Top stories, weather and traffic."
+        },
+        {
+          "id": "freeview-news-0100",
+          "title": "Market Watch",
+          "start": "2026-01-05T01:00:00Z",
+          "end": "2026-01-05T01:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Stocks, crypto and the economy in thirty minutes."
+        },
+        {
+          "id": "freeview-news-0130",
+          "title": "World Desk",
+          "start": "2026-01-05T01:30:00Z",
+          "end": "2026-01-05T02:30:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "International correspondents report from around the globe."
+        },
+        {
+          "id": "freeview-news-0230",
+          "title": "Weather Now",
+          "start": "2026-01-05T02:30:00Z",
+          "end": "2026-01-05T03:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Local and national forecasts."
+        },
+        {
+          "id": "freeview-news-0300",
+          "title": "The Daily Report",
+          "start": "2026-01-05T03:00:00Z",
+          "end": "2026-01-05T04:30:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "In-depth coverage of the day's biggest stories."
+        },
+        {
+          "id": "freeview-news-0430",
+          "title": "Headlines",
+          "start": "2026-01-05T04:30:00Z",
+          "end": "2026-01-05T05:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Top stories, weather and traffic."
+        },
+        {
+          "id": "freeview-news-0530",
+          "title": "Market Watch",
+          "start": "2026-01-05T05:30:00Z",
+          "end": "2026-01-05T06:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Stocks, crypto and the economy in thirty minutes."
+        },
+        {
+          "id": "freeview-news-0600",
+          "title": "World Desk",
+          "start": "2026-01-05T06:00:00Z",
+          "end": "2026-01-05T07:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "International correspondents report from around the globe."
+        },
+        {
+          "id": "freeview-news-0700",
+          "title": "Weather Now",
+          "start": "2026-01-05T07:00:00Z",
+          "end": "2026-01-05T07:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Local and national forecasts."
+        },
+        {
+          "id": "freeview-news-0730",
+          "title": "The Daily Report",
+          "start": "2026-01-05T07:30:00Z",
+          "end": "2026-01-05T09:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "In-depth coverage of the day's biggest stories."
+        },
+        {
+          "id": "freeview-news-0900",
+          "title": "Headlines",
+          "start": "2026-01-05T09:00:00Z",
+          "end": "2026-01-05T10:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Top stories, weather and traffic."
+        },
+        {
+          "id": "freeview-news-1000",
+          "title": "Market Watch",
+          "start": "2026-01-05T10:00:00Z",
+          "end": "2026-01-05T10:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Stocks, crypto and the economy in thirty minutes."
+        },
+        {
+          "id": "freeview-news-1030",
+          "title": "World Desk",
+          "start": "2026-01-05T10:30:00Z",
+          "end": "2026-01-05T11:30:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "International correspondents report from around the globe."
+        },
+        {
+          "id": "freeview-news-1130",
+          "title": "Weather Now",
+          "start": "2026-01-05T11:30:00Z",
+          "end": "2026-01-05T12:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Local and national forecasts."
+        },
+        {
+          "id": "freeview-news-1200",
+          "title": "The Daily Report",
+          "start": "2026-01-05T12:00:00Z",
+          "end": "2026-01-05T13:30:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "In-depth coverage of the day's biggest stories."
+        },
+        {
+          "id": "freeview-news-1330",
+          "title": "Headlines",
+          "start": "2026-01-05T13:30:00Z",
+          "end": "2026-01-05T14:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Top stories, weather and traffic."
+        },
+        {
+          "id": "freeview-news-1430",
+          "title": "Market Watch",
+          "start": "2026-01-05T14:30:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Stocks, crypto and the economy in thirty minutes."
+        },
+        {
+          "id": "freeview-news-1500",
+          "title": "World Desk",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T16:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "International correspondents report from around the globe."
+        },
+        {
+          "id": "freeview-news-1600",
+          "title": "Weather Now",
+          "start": "2026-01-05T16:00:00Z",
+          "end": "2026-01-05T16:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Local and national forecasts."
+        },
+        {
+          "id": "freeview-news-1630",
+          "title": "The Daily Report",
+          "start": "2026-01-05T16:30:00Z",
+          "end": "2026-01-05T18:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "In-depth coverage of the day's biggest stories."
+        },
+        {
+          "id": "freeview-news-1800",
+          "title": "Headlines",
+          "start": "2026-01-05T18:00:00Z",
+          "end": "2026-01-05T19:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Top stories, weather and traffic."
+        },
+        {
+          "id": "freeview-news-1900",
+          "title": "Market Watch",
+          "start": "2026-01-05T19:00:00Z",
+          "end": "2026-01-05T19:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Stocks, crypto and the economy in thirty minutes."
+        },
+        {
+          "id": "freeview-news-1930",
+          "title": "World Desk",
+          "start": "2026-01-05T19:30:00Z",
+          "end": "2026-01-05T20:30:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "International correspondents report from around the globe."
+        },
+        {
+          "id": "freeview-news-2030",
+          "title": "Weather Now",
+          "start": "2026-01-05T20:30:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Local and national forecasts."
+        },
+        {
+          "id": "freeview-news-2100",
+          "title": "The Daily Report",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T22:30:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "In-depth coverage of the day's biggest stories."
+        },
+        {
+          "id": "freeview-news-2230",
+          "title": "Headlines",
+          "start": "2026-01-05T22:30:00Z",
+          "end": "2026-01-05T23:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Top stories, weather and traffic."
+        },
+        {
+          "id": "freeview-news-2330",
+          "title": "Market Watch",
+          "start": "2026-01-05T23:30:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Stocks, crypto and the economy in thirty minutes."
+        }
+      ]
+    },
+    {
+      "id": "global-report",
+      "number": 102,
+      "name": "Global Report",
+      "genre": "News",
+      "logo": "/logos/global-report.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "global-report-0000",
+          "title": "Global Briefing",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T00:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "The world in thirty minutes."
+        },
+        {
+          "id": "global-report-0030",
+          "title": "Frontline Stories",
+          "start": "2026-01-05T00:30:00Z",
+          "end": "2026-01-05T01:30:00Z",
+          "rating": "TV-14",
+          "genre": "News",
+          "description": "Reporting from conflict zones. Viewer discretion advised."
+        },
+        {
+          "id": "global-report-0130",
+          "title": "Tech Today",
+          "start": "2026-01-05T01:30:00Z",
+          "end": "2026-01-05T02:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Gadgets, startups and the future of tech."
+        },
+        {
+          "id": "global-report-0200",
+          "title": "The Interview",
+          "start": "2026-01-05T02:00:00Z",
+          "end": "2026-01-05T03:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "Long-form conversations with newsmakers."
+        },
+        {
+          "id": "global-report-0300",
+          "title": "Global Briefing",
+          "start": "2026-01-05T03:00:00Z",
+          "end": "2026-01-05T03:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "The world in thirty minutes."
+        },
+        {
+          "id": "global-report-0330",
+          "title": "Frontline Stories",
+          "start": "2026-01-05T03:30:00Z",
+          "end": "2026-01-05T04:30:00Z",
+          "rating": "TV-14",
+          "genre": "News",
+          "description": "Reporting from conflict zones. Viewer discretion advised."
+        },
+        {
+          "id": "global-report-0430",
+          "title": "Tech Today",
+          "start": "2026-01-05T04:30:00Z",
+          "end": "2026-01-05T05:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Gadgets, startups and the future of tech."
+        },
+        {
+          "id": "global-report-0500",
+          "title": "The Interview",
+          "start": "2026-01-05T05:00:00Z",
+          "end": "2026-01-05T06:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "Long-form conversations with newsmakers."
+        },
+        {
+          "id": "global-report-0600",
+          "title": "Global Briefing",
+          "start": "2026-01-05T06:00:00Z",
+          "end": "2026-01-05T06:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "The world in thirty minutes."
+        },
+        {
+          "id": "global-report-0630",
+          "title": "Frontline Stories",
+          "start": "2026-01-05T06:30:00Z",
+          "end": "2026-01-05T07:30:00Z",
+          "rating": "TV-14",
+          "genre": "News",
+          "description": "Reporting from conflict zones. Viewer discretion advised."
+        },
+        {
+          "id": "global-report-0730",
+          "title": "Tech Today",
+          "start": "2026-01-05T07:30:00Z",
+          "end": "2026-01-05T08:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Gadgets, startups and the future of tech."
+        },
+        {
+          "id": "global-report-0800",
+          "title": "The Interview",
+          "start": "2026-01-05T08:00:00Z",
+          "end": "2026-01-05T09:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "Long-form conversations with newsmakers."
+        },
+        {
+          "id": "global-report-0900",
+          "title": "Global Briefing",
+          "start": "2026-01-05T09:00:00Z",
+          "end": "2026-01-05T09:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "The world in thirty minutes."
+        },
+        {
+          "id": "global-report-0930",
+          "title": "Frontline Stories",
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2026-01-05T10:30:00Z",
+          "rating": "TV-14",
+          "genre": "News",
+          "description": "Reporting from conflict zones. Viewer discretion advised."
+        },
+        {
+          "id": "global-report-1030",
+          "title": "Tech Today",
+          "start": "2026-01-05T10:30:00Z",
+          "end": "2026-01-05T11:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Gadgets, startups and the future of tech."
+        },
+        {
+          "id": "global-report-1100",
+          "title": "The Interview",
+          "start": "2026-01-05T11:00:00Z",
+          "end": "2026-01-05T12:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "Long-form conversations with newsmakers."
+        },
+        {
+          "id": "global-report-1200",
+          "title": "Global Briefing",
+          "start": "2026-01-05T12:00:00Z",
+          "end": "2026-01-05T12:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "The world in thirty minutes."
+        },
+        {
+          "id": "global-report-1230",
+          "title": "Frontline Stories",
+          "start": "2026-01-05T12:30:00Z",
+          "end": "2026-01-05T13:30:00Z",
+          "rating": "TV-14",
+          "genre": "News",
+          "description": "Reporting from conflict zones. Viewer discretion advised."
+        },
+        {
+          "id": "global-report-1330",
+          "title": "Tech Today",
+          "start": "2026-01-05T13:30:00Z",
+          "end": "2026-01-05T14:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Gadgets, startups and the future of tech."
+        },
+        {
+          "id": "global-report-1400",
+          "title": "The Interview",
+          "start": "2026-01-05T14:00:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "Long-form conversations with newsmakers."
+        },
+        {
+          "id": "global-report-1500",
+          "title": "Global Briefing",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T15:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "The world in thirty minutes."
+        },
+        {
+          "id": "global-report-1530",
+          "title": "Frontline Stories",
+          "start": "2026-01-05T15:30:00Z",
+          "end": "2026-01-05T16:30:00Z",
+          "rating": "TV-14",
+          "genre": "News",
+          "description": "Reporting from conflict zones. Viewer discretion advised."
+        },
+        {
+          "id": "global-report-1630",
+          "title": "Tech Today",
+          "start": "2026-01-05T16:30:00Z",
+          "end": "2026-01-05T17:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Gadgets, startups and the future of tech."
+        },
+        {
+          "id": "global-report-1700",
+          "title": "The Interview",
+          "start": "2026-01-05T17:00:00Z",
+          "end": "2026-01-05T18:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "Long-form conversations with newsmakers."
+        },
+        {
+          "id": "global-report-1800",
+          "title": "Global Briefing",
+          "start": "2026-01-05T18:00:00Z",
+          "end": "2026-01-05T18:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "The world in thirty minutes."
+        },
+        {
+          "id": "global-report-1830",
+          "title": "Frontline Stories",
+          "start": "2026-01-05T18:30:00Z",
+          "end": "2026-01-05T19:30:00Z",
+          "rating": "TV-14",
+          "genre": "News",
+          "description": "Reporting from conflict zones. Viewer discretion advised."
+        },
+        {
+          "id": "global-report-1930",
+          "title": "Tech Today",
+          "start": "2026-01-05T19:30:00Z",
+          "end": "2026-01-05T20:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Gadgets, startups and the future of tech."
+        },
+        {
+          "id": "global-report-2000",
+          "title": "The Interview",
+          "start": "2026-01-05T20:00:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "Long-form conversations with newsmakers."
+        },
+        {
+          "id": "global-report-2100",
+          "title": "Global Briefing",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T21:30:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "The world in thirty minutes."
+        },
+        {
+          "id": "global-report-2130",
+          "title": "Frontline Stories",
+          "start": "2026-01-05T21:30:00Z",
+          "end": "2026-01-05T22:30:00Z",
+          "rating": "TV-14",
+          "genre": "News",
+          "description": "Reporting from conflict zones. Viewer discretion advised."
+        },
+        {
+          "id": "global-report-2230",
+          "title": "Tech Today",
+          "start": "2026-01-05T22:30:00Z",
+          "end": "2026-01-05T23:00:00Z",
+          "rating": "TV-G",
+          "genre": "News",
+          "description": "Gadgets, startups and the future of tech."
+        },
+        {
+          "id": "global-report-2300",
+          "title": "The Interview",
+          "start": "2026-01-05T23:00:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-PG",
+          "genre": "News",
+          "description": "Long-form conversations with newsmakers."
+        }
+      ]
+    },
+    {
+      "id": "sports-zone",
+      "number": 201,
+      "name": "Sports Zone",
+      "genre": "Sports",
+      "logo": "/logos/sports-zone.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "sports-zone-0000",
+          "title": "SportsCenter Live",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T01:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Scores, highlights and analysis."
+        },
+        {
+          "id": "sports-zone-0100",
+          "title": "Pro Football: Seattle vs Denver",
+          "start": "2026-01-05T01:00:00Z",
+          "end": "2026-01-05T04:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Live regular-season matchup."
+        },
+        {
+          "id": "sports-zone-0400",
+          "title": "Post-Game Show",
+          "start": "2026-01-05T04:00:00Z",
+          "end": "2026-01-05T04:30:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Reactions and press conferences."
+        },
+        {
+          "id": "sports-zone-0430",
+          "title": "Fantasy Hour",
+          "start": "2026-01-05T04:30:00Z",
+          "end": "2026-01-05T05:30:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Start/sit advice for your fantasy league."
+        },
+        {
+          "id": "sports-zone-0530",
+          "title": "SportsCenter Live",
+          "start": "2026-01-05T05:30:00Z",
+          "end": "2026-01-05T06:30:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Scores, highlights and analysis."
+        },
+        {
+          "id": "sports-zone-0630",
+          "title": "Pro Football: Seattle vs Denver",
+          "start": "2026-01-05T06:30:00Z",
+          "end": "2026-01-05T09:30:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Live regular-season matchup."
+        },
+        {
+          "id": "sports-zone-0930",
+          "title": "Post-Game Show",
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2026-01-05T10:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Reactions and press conferences."
+        },
+        {
+          "id": "sports-zone-1000",
+          "title": "Fantasy Hour",
+          "start": "2026-01-05T10:00:00Z",
+          "end": "2026-01-05T11:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Start/sit advice for your fantasy league."
+        },
+        {
+          "id": "sports-zone-1100",
+          "title": "SportsCenter Live",
+          "start": "2026-01-05T11:00:00Z",
+          "end": "2026-01-05T12:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Scores, highlights and analysis."
+        },
+        {
+          "id": "sports-zone-1200",
+          "title": "Pro Football: Seattle vs Denver",
+          "start": "2026-01-05T12:00:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Live regular-season matchup."
+        },
+        {
+          "id": "sports-zone-1500",
+          "title": "Post-Game Show",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T15:30:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Reactions and press conferences."
+        },
+        {
+          "id": "sports-zone-1530",
+          "title": "Fantasy Hour",
+          "start": "2026-01-05T15:30:00Z",
+          "end": "2026-01-05T16:30:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Start/sit advice for your fantasy league."
+        },
+        {
+          "id": "sports-zone-1630",
+          "title": "SportsCenter Live",
+          "start": "2026-01-05T16:30:00Z",
+          "end": "2026-01-05T17:30:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Scores, highlights and analysis."
+        },
+        {
+          "id": "sports-zone-1730",
+          "title": "Pro Football: Seattle vs Denver",
+          "start": "2026-01-05T17:30:00Z",
+          "end": "2026-01-05T20:30:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Live regular-season matchup."
+        },
+        {
+          "id": "sports-zone-2030",
+          "title": "Post-Game Show",
+          "start": "2026-01-05T20:30:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Reactions and press conferences."
+        },
+        {
+          "id": "sports-zone-2100",
+          "title": "Fantasy Hour",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T22:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Start/sit advice for your fantasy league."
+        },
+        {
+          "id": "sports-zone-2200",
+          "title": "SportsCenter Live",
+          "start": "2026-01-05T22:00:00Z",
+          "end": "2026-01-05T23:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Scores, highlights and analysis."
+        },
+        {
+          "id": "sports-zone-2300",
+          "title": "Pro Football: Seattle vs Denver",
+          "start": "2026-01-05T23:00:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-G",
+          "genre": "Sports",
+          "description": "Live regular-season matchup."
+        }
+      ]
+    },
+    {
+      "id": "extreme-play",
+      "number": 202,
+      "name": "Extreme Play",
+      "genre": "Sports",
+      "logo": "/logos/extreme-play.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "extreme-play-0000",
+          "title": "Big Wave Surfing",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T01:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "The world's best surfers take on 50-foot waves."
+        },
+        {
+          "id": "extreme-play-0100",
+          "title": "Cage Fighting Championship",
+          "start": "2026-01-05T01:00:00Z",
+          "end": "2026-01-05T03:00:00Z",
+          "rating": "TV-14",
+          "genre": "Sports",
+          "description": "Full-contact title fights."
+        },
+        {
+          "id": "extreme-play-0300",
+          "title": "Skate Park Sessions",
+          "start": "2026-01-05T03:00:00Z",
+          "end": "2026-01-05T03:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "Street and vert skating highlights."
+        },
+        {
+          "id": "extreme-play-0330",
+          "title": "Big Wave Surfing",
+          "start": "2026-01-05T03:30:00Z",
+          "end": "2026-01-05T04:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "The world's best surfers take on 50-foot waves."
+        },
+        {
+          "id": "extreme-play-0430",
+          "title": "Cage Fighting Championship",
+          "start": "2026-01-05T04:30:00Z",
+          "end": "2026-01-05T06:30:00Z",
+          "rating": "TV-14",
+          "genre": "Sports",
+          "description": "Full-contact title fights."
+        },
+        {
+          "id": "extreme-play-0630",
+          "title": "Skate Park Sessions",
+          "start": "2026-01-05T06:30:00Z",
+          "end": "2026-01-05T07:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "Street and vert skating highlights."
+        },
+        {
+          "id": "extreme-play-0700",
+          "title": "Big Wave Surfing",
+          "start": "2026-01-05T07:00:00Z",
+          "end": "2026-01-05T08:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "The world's best surfers take on 50-foot waves."
+        },
+        {
+          "id": "extreme-play-0800",
+          "title": "Cage Fighting Championship",
+          "start": "2026-01-05T08:00:00Z",
+          "end": "2026-01-05T10:00:00Z",
+          "rating": "TV-14",
+          "genre": "Sports",
+          "description": "Full-contact title fights."
+        },
+        {
+          "id": "extreme-play-1000",
+          "title": "Skate Park Sessions",
+          "start": "2026-01-05T10:00:00Z",
+          "end": "2026-01-05T10:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "Street and vert skating highlights."
+        },
+        {
+          "id": "extreme-play-1030",
+          "title": "Big Wave Surfing",
+          "start": "2026-01-05T10:30:00Z",
+          "end": "2026-01-05T11:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "The world's best surfers take on 50-foot waves."
+        },
+        {
+          "id": "extreme-play-1130",
+          "title": "Cage Fighting Championship",
+          "start": "2026-01-05T11:30:00Z",
+          "end": "2026-01-05T13:30:00Z",
+          "rating": "TV-14",
+          "genre": "Sports",
+          "description": "Full-contact title fights."
+        },
+        {
+          "id": "extreme-play-1330",
+          "title": "Skate Park Sessions",
+          "start": "2026-01-05T13:30:00Z",
+          "end": "2026-01-05T14:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "Street and vert skating highlights."
+        },
+        {
+          "id": "extreme-play-1400",
+          "title": "Big Wave Surfing",
+          "start": "2026-01-05T14:00:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "The world's best surfers take on 50-foot waves."
+        },
+        {
+          "id": "extreme-play-1500",
+          "title": "Cage Fighting Championship",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T17:00:00Z",
+          "rating": "TV-14",
+          "genre": "Sports",
+          "description": "Full-contact title fights."
+        },
+        {
+          "id": "extreme-play-1700",
+          "title": "Skate Park Sessions",
+          "start": "2026-01-05T17:00:00Z",
+          "end": "2026-01-05T17:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "Street and vert skating highlights."
+        },
+        {
+          "id": "extreme-play-1730",
+          "title": "Big Wave Surfing",
+          "start": "2026-01-05T17:30:00Z",
+          "end": "2026-01-05T18:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "The world's best surfers take on 50-foot waves."
+        },
+        {
+          "id": "extreme-play-1830",
+          "title": "Cage Fighting Championship",
+          "start": "2026-01-05T18:30:00Z",
+          "end": "2026-01-05T20:30:00Z",
+          "rating": "TV-14",
+          "genre": "Sports",
+          "description": "Full-contact title fights."
+        },
+        {
+          "id": "extreme-play-2030",
+          "title": "Skate Park Sessions",
+          "start": "2026-01-05T20:30:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "Street and vert skating highlights."
+        },
+        {
+          "id": "extreme-play-2100",
+          "title": "Big Wave Surfing",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T22:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Sports",
+          "description": "The world's best surfers take on 50-foot waves."
+        },
+        {
+          "id": "extreme-play-2200",
+          "title": "Cage Fighting Championship",
+          "start": "2026-01-05T22:00:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-14",
+          "genre": "Sports",
+          "description": "Full-contact title fights."
+        }
+      ]
+    },
+    {
+      "id": "movie-vault",
+      "number": 301,
+      "name": "Movie Vault",
+      "genre": "Movies",
+      "logo": "/logos/movie-vault.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "movie-vault-0000",
+          "title": "Midnight Heist",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T02:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Movies",
+          "description": "A crew of thieves plans one last job. Contains violence and strong language."
+        },
+        {
+          "id": "movie-vault-0200",
+          "title": "The Long Road Home",
+          "start": "2026-01-05T02:00:00Z",
+          "end": "2026-01-05T03:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "A family road trip across the country goes hilariously wrong."
+        },
+        {
+          "id": "movie-vault-0330",
+          "title": "Steel Horizon",
+          "start": "2026-01-05T03:30:00Z",
+          "end": "2026-01-05T06:00:00Z",
+          "rating": "TV-14",
+          "genre": "Movies",
+          "description": "Giant robots defend Earth from an alien invasion."
+        },
+        {
+          "id": "movie-vault-0600",
+          "title": "Night Terrors",
+          "start": "2026-01-05T06:00:00Z",
+          "end": "2026-01-05T07:30:00Z",
+          "rating": "TV-MA",
+          "genre": "Movies",
+          "description": "A haunted house horror. Contains graphic violence."
+        },
+        {
+          "id": "movie-vault-0730",
+          "title": "Midnight Heist",
+          "start": "2026-01-05T07:30:00Z",
+          "end": "2026-01-05T09:30:00Z",
+          "rating": "TV-MA",
+          "genre": "Movies",
+          "description": "A crew of thieves plans one last job. Contains violence and strong language."
+        },
+        {
+          "id": "movie-vault-0930",
+          "title": "The Long Road Home",
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2026-01-05T11:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "A family road trip across the country goes hilariously wrong."
+        },
+        {
+          "id": "movie-vault-1100",
+          "title": "Steel Horizon",
+          "start": "2026-01-05T11:00:00Z",
+          "end": "2026-01-05T13:30:00Z",
+          "rating": "TV-14",
+          "genre": "Movies",
+          "description": "Giant robots defend Earth from an alien invasion."
+        },
+        {
+          "id": "movie-vault-1330",
+          "title": "Night Terrors",
+          "start": "2026-01-05T13:30:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Movies",
+          "description": "A haunted house horror. Contains graphic violence."
+        },
+        {
+          "id": "movie-vault-1500",
+          "title": "Midnight Heist",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T17:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Movies",
+          "description": "A crew of thieves plans one last job. Contains violence and strong language."
+        },
+        {
+          "id": "movie-vault-1700",
+          "title": "The Long Road Home",
+          "start": "2026-01-05T17:00:00Z",
+          "end": "2026-01-05T18:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "A family road trip across the country goes hilariously wrong."
+        },
+        {
+          "id": "movie-vault-1830",
+          "title": "Steel Horizon",
+          "start": "2026-01-05T18:30:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-14",
+          "genre": "Movies",
+          "description": "Giant robots defend Earth from an alien invasion."
+        },
+        {
+          "id": "movie-vault-2100",
+          "title": "Night Terrors",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T22:30:00Z",
+          "rating": "TV-MA",
+          "genre": "Movies",
+          "description": "A haunted house horror. Contains graphic violence."
+        },
+        {
+          "id": "movie-vault-2230",
+          "title": "Midnight Heist",
+          "start": "2026-01-05T22:30:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Movies",
+          "description": "A crew of thieves plans one last job. Contains violence and strong language."
+        }
+      ]
+    },
+    {
+      "id": "classic-cinema",
+      "number": 302,
+      "name": "Classic Cinema",
+      "genre": "Movies",
+      "logo": "/logos/classic-cinema.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "classic-cinema-0000",
+          "title": "Casablanca Nights",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T02:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "Romance and intrigue in wartime Morocco."
+        },
+        {
+          "id": "classic-cinema-0200",
+          "title": "The Silent Detective",
+          "start": "2026-01-05T02:00:00Z",
+          "end": "2026-01-05T03:30:00Z",
+          "rating": "TV-G",
+          "genre": "Movies",
+          "description": "A black-and-white mystery classic."
+        },
+        {
+          "id": "classic-cinema-0330",
+          "title": "Western Sunset",
+          "start": "2026-01-05T03:30:00Z",
+          "end": "2026-01-05T05:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "A lone rider protects a frontier town."
+        },
+        {
+          "id": "classic-cinema-0530",
+          "title": "Casablanca Nights",
+          "start": "2026-01-05T05:30:00Z",
+          "end": "2026-01-05T07:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "Romance and intrigue in wartime Morocco."
+        },
+        {
+          "id": "classic-cinema-0730",
+          "title": "The Silent Detective",
+          "start": "2026-01-05T07:30:00Z",
+          "end": "2026-01-05T09:00:00Z",
+          "rating": "TV-G",
+          "genre": "Movies",
+          "description": "A black-and-white mystery classic."
+        },
+        {
+          "id": "classic-cinema-0900",
+          "title": "Western Sunset",
+          "start": "2026-01-05T09:00:00Z",
+          "end": "2026-01-05T11:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "A lone rider protects a frontier town."
+        },
+        {
+          "id": "classic-cinema-1100",
+          "title": "Casablanca Nights",
+          "start": "2026-01-05T11:00:00Z",
+          "end": "2026-01-05T13:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "Romance and intrigue in wartime Morocco."
+        },
+        {
+          "id": "classic-cinema-1300",
+          "title": "The Silent Detective",
+          "start": "2026-01-05T13:00:00Z",
+          "end": "2026-01-05T14:30:00Z",
+          "rating": "TV-G",
+          "genre": "Movies",
+          "description": "A black-and-white mystery classic."
+        },
+        {
+          "id": "classic-cinema-1430",
+          "title": "Western Sunset",
+          "start": "2026-01-05T14:30:00Z",
+          "end": "2026-01-05T16:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "A lone rider protects a frontier town."
+        },
+        {
+          "id": "classic-cinema-1630",
+          "title": "Casablanca Nights",
+          "start": "2026-01-05T16:30:00Z",
+          "end": "2026-01-05T18:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "Romance and intrigue in wartime Morocco."
+        },
+        {
+          "id": "classic-cinema-1830",
+          "title": "The Silent Detective",
+          "start": "2026-01-05T18:30:00Z",
+          "end": "2026-01-05T20:00:00Z",
+          "rating": "TV-G",
+          "genre": "Movies",
+          "description": "A black-and-white mystery classic."
+        },
+        {
+          "id": "classic-cinema-2000",
+          "title": "Western Sunset",
+          "start": "2026-01-05T20:00:00Z",
+          "end": "2026-01-05T22:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "A lone rider protects a frontier town."
+        },
+        {
+          "id": "classic-cinema-2200",
+          "title": "Casablanca Nights",
+          "start": "2026-01-05T22:00:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Movies",
+          "description": "Romance and intrigue in wartime Morocco."
+        }
+      ]
+    },
+    {
+      "id": "kids-club",
+      "number": 401,
+      "name": "Kids Club",
+      "genre": "Kids",
+      "logo": "/logos/kids-club.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "kids-club-0000",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T00:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-0030",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T00:30:00Z",
+          "end": "2026-01-05T01:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-0100",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T01:00:00Z",
+          "end": "2026-01-05T01:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-0130",
+          "title": "Story Time",
+          "start": "2026-01-05T01:30:00Z",
+          "end": "2026-01-05T02:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-0200",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T02:00:00Z",
+          "end": "2026-01-05T02:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-0230",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T02:30:00Z",
+          "end": "2026-01-05T03:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-0300",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T03:00:00Z",
+          "end": "2026-01-05T03:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-0330",
+          "title": "Story Time",
+          "start": "2026-01-05T03:30:00Z",
+          "end": "2026-01-05T04:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-0400",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T04:00:00Z",
+          "end": "2026-01-05T04:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-0430",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T04:30:00Z",
+          "end": "2026-01-05T05:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-0500",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T05:00:00Z",
+          "end": "2026-01-05T05:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-0530",
+          "title": "Story Time",
+          "start": "2026-01-05T05:30:00Z",
+          "end": "2026-01-05T06:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-0600",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T06:00:00Z",
+          "end": "2026-01-05T06:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-0630",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T06:30:00Z",
+          "end": "2026-01-05T07:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-0700",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T07:00:00Z",
+          "end": "2026-01-05T07:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-0730",
+          "title": "Story Time",
+          "start": "2026-01-05T07:30:00Z",
+          "end": "2026-01-05T08:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-0800",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T08:00:00Z",
+          "end": "2026-01-05T08:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-0830",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T08:30:00Z",
+          "end": "2026-01-05T09:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-0900",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T09:00:00Z",
+          "end": "2026-01-05T09:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-0930",
+          "title": "Story Time",
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2026-01-05T10:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-1000",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T10:00:00Z",
+          "end": "2026-01-05T10:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-1030",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T10:30:00Z",
+          "end": "2026-01-05T11:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-1100",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T11:00:00Z",
+          "end": "2026-01-05T11:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-1130",
+          "title": "Story Time",
+          "start": "2026-01-05T11:30:00Z",
+          "end": "2026-01-05T12:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-1200",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T12:00:00Z",
+          "end": "2026-01-05T12:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-1230",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T12:30:00Z",
+          "end": "2026-01-05T13:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-1300",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T13:00:00Z",
+          "end": "2026-01-05T13:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-1330",
+          "title": "Story Time",
+          "start": "2026-01-05T13:30:00Z",
+          "end": "2026-01-05T14:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-1400",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T14:00:00Z",
+          "end": "2026-01-05T14:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-1430",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T14:30:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-1500",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T15:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-1530",
+          "title": "Story Time",
+          "start": "2026-01-05T15:30:00Z",
+          "end": "2026-01-05T16:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-1600",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T16:00:00Z",
+          "end": "2026-01-05T16:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-1630",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T16:30:00Z",
+          "end": "2026-01-05T17:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-1700",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T17:00:00Z",
+          "end": "2026-01-05T17:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-1730",
+          "title": "Story Time",
+          "start": "2026-01-05T17:30:00Z",
+          "end": "2026-01-05T18:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-1800",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T18:00:00Z",
+          "end": "2026-01-05T18:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-1830",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T18:30:00Z",
+          "end": "2026-01-05T19:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-1900",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T19:00:00Z",
+          "end": "2026-01-05T19:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-1930",
+          "title": "Story Time",
+          "start": "2026-01-05T19:30:00Z",
+          "end": "2026-01-05T20:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-2000",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T20:00:00Z",
+          "end": "2026-01-05T20:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-2030",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T20:30:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-2100",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T21:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-2130",
+          "title": "Story Time",
+          "start": "2026-01-05T21:30:00Z",
+          "end": "2026-01-05T22:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        },
+        {
+          "id": "kids-club-2200",
+          "title": "Alphabet Friends",
+          "start": "2026-01-05T22:00:00Z",
+          "end": "2026-01-05T22:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Learning letters with songs and puppets."
+        },
+        {
+          "id": "kids-club-2230",
+          "title": "Dino Explorers",
+          "start": "2026-01-05T22:30:00Z",
+          "end": "2026-01-05T23:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Young paleontologists dig for fossils."
+        },
+        {
+          "id": "kids-club-2300",
+          "title": "Science Lab Jr.",
+          "start": "2026-01-05T23:00:00Z",
+          "end": "2026-01-05T23:30:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Fun experiments you can try at home."
+        },
+        {
+          "id": "kids-club-2330",
+          "title": "Story Time",
+          "start": "2026-01-05T23:30:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Classic bedtime stories, read aloud."
+        }
+      ]
+    },
+    {
+      "id": "toon-time",
+      "number": 402,
+      "name": "Toon Time",
+      "genre": "Kids",
+      "logo": "/logos/toon-time.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "toon-time-0000",
+          "title": "Space Cadets",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T00:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-0030",
+          "title": "Robo Pals",
+          "start": "2026-01-05T00:30:00Z",
+          "end": "2026-01-05T01:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-0100",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T01:00:00Z",
+          "end": "2026-01-05T02:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-0200",
+          "title": "Space Cadets",
+          "start": "2026-01-05T02:00:00Z",
+          "end": "2026-01-05T02:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-0230",
+          "title": "Robo Pals",
+          "start": "2026-01-05T02:30:00Z",
+          "end": "2026-01-05T03:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-0300",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T03:00:00Z",
+          "end": "2026-01-05T04:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-0400",
+          "title": "Space Cadets",
+          "start": "2026-01-05T04:00:00Z",
+          "end": "2026-01-05T04:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-0430",
+          "title": "Robo Pals",
+          "start": "2026-01-05T04:30:00Z",
+          "end": "2026-01-05T05:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-0500",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T05:00:00Z",
+          "end": "2026-01-05T06:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-0600",
+          "title": "Space Cadets",
+          "start": "2026-01-05T06:00:00Z",
+          "end": "2026-01-05T06:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-0630",
+          "title": "Robo Pals",
+          "start": "2026-01-05T06:30:00Z",
+          "end": "2026-01-05T07:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-0700",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T07:00:00Z",
+          "end": "2026-01-05T08:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-0800",
+          "title": "Space Cadets",
+          "start": "2026-01-05T08:00:00Z",
+          "end": "2026-01-05T08:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-0830",
+          "title": "Robo Pals",
+          "start": "2026-01-05T08:30:00Z",
+          "end": "2026-01-05T09:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-0900",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T09:00:00Z",
+          "end": "2026-01-05T10:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-1000",
+          "title": "Space Cadets",
+          "start": "2026-01-05T10:00:00Z",
+          "end": "2026-01-05T10:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-1030",
+          "title": "Robo Pals",
+          "start": "2026-01-05T10:30:00Z",
+          "end": "2026-01-05T11:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-1100",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T11:00:00Z",
+          "end": "2026-01-05T12:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-1200",
+          "title": "Space Cadets",
+          "start": "2026-01-05T12:00:00Z",
+          "end": "2026-01-05T12:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-1230",
+          "title": "Robo Pals",
+          "start": "2026-01-05T12:30:00Z",
+          "end": "2026-01-05T13:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-1300",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T13:00:00Z",
+          "end": "2026-01-05T14:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-1400",
+          "title": "Space Cadets",
+          "start": "2026-01-05T14:00:00Z",
+          "end": "2026-01-05T14:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-1430",
+          "title": "Robo Pals",
+          "start": "2026-01-05T14:30:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-1500",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T16:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-1600",
+          "title": "Space Cadets",
+          "start": "2026-01-05T16:00:00Z",
+          "end": "2026-01-05T16:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-1630",
+          "title": "Robo Pals",
+          "start": "2026-01-05T16:30:00Z",
+          "end": "2026-01-05T17:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-1700",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T17:00:00Z",
+          "end": "2026-01-05T18:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-1800",
+          "title": "Space Cadets",
+          "start": "2026-01-05T18:00:00Z",
+          "end": "2026-01-05T18:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-1830",
+          "title": "Robo Pals",
+          "start": "2026-01-05T18:30:00Z",
+          "end": "2026-01-05T19:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-1900",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T19:00:00Z",
+          "end": "2026-01-05T20:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-2000",
+          "title": "Space Cadets",
+          "start": "2026-01-05T20:00:00Z",
+          "end": "2026-01-05T20:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-2030",
+          "title": "Robo Pals",
+          "start": "2026-01-05T20:30:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-2100",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T22:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        },
+        {
+          "id": "toon-time-2200",
+          "title": "Space Cadets",
+          "start": "2026-01-05T22:00:00Z",
+          "end": "2026-01-05T22:30:00Z",
+          "rating": "TV-Y",
+          "genre": "Kids",
+          "description": "Animated adventures among the stars."
+        },
+        {
+          "id": "toon-time-2230",
+          "title": "Robo Pals",
+          "start": "2026-01-05T22:30:00Z",
+          "end": "2026-01-05T23:00:00Z",
+          "rating": "TV-G",
+          "genre": "Kids",
+          "description": "Two robots learn about friendship."
+        },
+        {
+          "id": "toon-time-2300",
+          "title": "Ninja Academy",
+          "start": "2026-01-05T23:00:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Kids",
+          "description": "Students train to become ninja heroes. Contains cartoon action."
+        }
+      ]
+    },
+    {
+      "id": "laugh-track",
+      "number": 501,
+      "name": "Laugh Track",
+      "genre": "Comedy",
+      "logo": "/logos/laugh-track.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "laugh-track-0000",
+          "title": "Office Hours",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T00:30:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "A workplace sitcom about a struggling startup."
+        },
+        {
+          "id": "laugh-track-0030",
+          "title": "Family Matters Again",
+          "start": "2026-01-05T00:30:00Z",
+          "end": "2026-01-05T01:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Comedy",
+          "description": "Three generations under one roof."
+        },
+        {
+          "id": "laugh-track-0100",
+          "title": "Celebrity Roast",
+          "start": "2026-01-05T01:00:00Z",
+          "end": "2026-01-05T02:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Comedy",
+          "description": "Comedians roast a celebrity guest. Contains strong language."
+        },
+        {
+          "id": "laugh-track-0200",
+          "title": "Stand-Up Spotlight",
+          "start": "2026-01-05T02:00:00Z",
+          "end": "2026-01-05T03:00:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "New comedians, fresh sets."
+        },
+        {
+          "id": "laugh-track-0300",
+          "title": "Office Hours",
+          "start": "2026-01-05T03:00:00Z",
+          "end": "2026-01-05T03:30:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "A workplace sitcom about a struggling startup."
+        },
+        {
+          "id": "laugh-track-0330",
+          "title": "Family Matters Again",
+          "start": "2026-01-05T03:30:00Z",
+          "end": "2026-01-05T04:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Comedy",
+          "description": "Three generations under one roof."
+        },
+        {
+          "id": "laugh-track-0400",
+          "title": "Celebrity Roast",
+          "start": "2026-01-05T04:00:00Z",
+          "end": "2026-01-05T05:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Comedy",
+          "description": "Comedians roast a celebrity guest. Contains strong language."
+        },
+        {
+          "id": "laugh-track-0500",
+          "title": "Stand-Up Spotlight",
+          "start": "2026-01-05T05:00:00Z",
+          "end": "2026-01-05T06:00:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "New comedians, fresh sets."
+        },
+        {
+          "id": "laugh-track-0600",
+          "title": "Office Hours",
+          "start": "2026-01-05T06:00:00Z",
+          "end": "2026-01-05T06:30:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "A workplace sitcom about a struggling startup."
+        },
+        {
+          "id": "laugh-track-0630",
+          "title": "Family Matters Again",
+          "start": "2026-01-05T06:30:00Z",
+          "end": "2026-01-05T07:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Comedy",
+          "description": "Three generations under one roof."
+        },
+        {
+          "id": "laugh-track-0700",
+          "title": "Celebrity Roast",
+          "start": "2026-01-05T07:00:00Z",
+          "end": "2026-01-05T08:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Comedy",
+          "description": "Comedians roast a celebrity guest. Contains strong language."
+        },
+        {
+          "id": "laugh-track-0800",
+          "title": "Stand-Up Spotlight",
+          "start": "2026-01-05T08:00:00Z",
+          "end": "2026-01-05T09:00:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "New comedians, fresh sets."
+        },
+        {
+          "id": "laugh-track-0900",
+          "title": "Office Hours",
+          "start": "2026-01-05T09:00:00Z",
+          "end": "2026-01-05T09:30:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "A workplace sitcom about a struggling startup."
+        },
+        {
+          "id": "laugh-track-0930",
+          "title": "Family Matters Again",
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2026-01-05T10:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Comedy",
+          "description": "Three generations under one roof."
+        },
+        {
+          "id": "laugh-track-1000",
+          "title": "Celebrity Roast",
+          "start": "2026-01-05T10:00:00Z",
+          "end": "2026-01-05T11:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Comedy",
+          "description": "Comedians roast a celebrity guest. Contains strong language."
+        },
+        {
+          "id": "laugh-track-1100",
+          "title": "Stand-Up Spotlight",
+          "start": "2026-01-05T11:00:00Z",
+          "end": "2026-01-05T12:00:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "New comedians, fresh sets."
+        },
+        {
+          "id": "laugh-track-1200",
+          "title": "Office Hours",
+          "start": "2026-01-05T12:00:00Z",
+          "end": "2026-01-05T12:30:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "A workplace sitcom about a struggling startup."
+        },
+        {
+          "id": "laugh-track-1230",
+          "title": "Family Matters Again",
+          "start": "2026-01-05T12:30:00Z",
+          "end": "2026-01-05T13:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Comedy",
+          "description": "Three generations under one roof."
+        },
+        {
+          "id": "laugh-track-1300",
+          "title": "Celebrity Roast",
+          "start": "2026-01-05T13:00:00Z",
+          "end": "2026-01-05T14:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Comedy",
+          "description": "Comedians roast a celebrity guest. Contains strong language."
+        },
+        {
+          "id": "laugh-track-1400",
+          "title": "Stand-Up Spotlight",
+          "start": "2026-01-05T14:00:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "New comedians, fresh sets."
+        },
+        {
+          "id": "laugh-track-1500",
+          "title": "Office Hours",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T15:30:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "A workplace sitcom about a struggling startup."
+        },
+        {
+          "id": "laugh-track-1530",
+          "title": "Family Matters Again",
+          "start": "2026-01-05T15:30:00Z",
+          "end": "2026-01-05T16:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Comedy",
+          "description": "Three generations under one roof."
+        },
+        {
+          "id": "laugh-track-1600",
+          "title": "Celebrity Roast",
+          "start": "2026-01-05T16:00:00Z",
+          "end": "2026-01-05T17:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Comedy",
+          "description": "Comedians roast a celebrity guest. Contains strong language."
+        },
+        {
+          "id": "laugh-track-1700",
+          "title": "Stand-Up Spotlight",
+          "start": "2026-01-05T17:00:00Z",
+          "end": "2026-01-05T18:00:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "New comedians, fresh sets."
+        },
+        {
+          "id": "laugh-track-1800",
+          "title": "Office Hours",
+          "start": "2026-01-05T18:00:00Z",
+          "end": "2026-01-05T18:30:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "A workplace sitcom about a struggling startup."
+        },
+        {
+          "id": "laugh-track-1830",
+          "title": "Family Matters Again",
+          "start": "2026-01-05T18:30:00Z",
+          "end": "2026-01-05T19:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Comedy",
+          "description": "Three generations under one roof."
+        },
+        {
+          "id": "laugh-track-1900",
+          "title": "Celebrity Roast",
+          "start": "2026-01-05T19:00:00Z",
+          "end": "2026-01-05T20:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Comedy",
+          "description": "Comedians roast a celebrity guest. Contains strong language."
+        },
+        {
+          "id": "laugh-track-2000",
+          "title": "Stand-Up Spotlight",
+          "start": "2026-01-05T20:00:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "New comedians, fresh sets."
+        },
+        {
+          "id": "laugh-track-2100",
+          "title": "Office Hours",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T21:30:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "A workplace sitcom about a struggling startup."
+        },
+        {
+          "id": "laugh-track-2130",
+          "title": "Family Matters Again",
+          "start": "2026-01-05T21:30:00Z",
+          "end": "2026-01-05T22:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Comedy",
+          "description": "Three generations under one roof."
+        },
+        {
+          "id": "laugh-track-2200",
+          "title": "Celebrity Roast",
+          "start": "2026-01-05T22:00:00Z",
+          "end": "2026-01-05T23:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Comedy",
+          "description": "Comedians roast a celebrity guest. Contains strong language."
+        },
+        {
+          "id": "laugh-track-2300",
+          "title": "Stand-Up Spotlight",
+          "start": "2026-01-05T23:00:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-14",
+          "genre": "Comedy",
+          "description": "New comedians, fresh sets."
+        }
+      ]
+    },
+    {
+      "id": "true-crime-files",
+      "number": 601,
+      "name": "True Crime Files",
+      "genre": "Crime",
+      "logo": "/logos/true-crime-files.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "true-crime-files-0000",
+          "title": "Cold Case Unit",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T01:00:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "Detectives reopen unsolved cases."
+        },
+        {
+          "id": "true-crime-files-0100",
+          "title": "Forensic Minds",
+          "start": "2026-01-05T01:00:00Z",
+          "end": "2026-01-05T02:00:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "How science cracks impossible cases."
+        },
+        {
+          "id": "true-crime-files-0200",
+          "title": "Killer Instinct",
+          "start": "2026-01-05T02:00:00Z",
+          "end": "2026-01-05T03:30:00Z",
+          "rating": "TV-MA",
+          "genre": "Crime",
+          "description": "Inside the minds of serial offenders. Contains disturbing content."
+        },
+        {
+          "id": "true-crime-files-0330",
+          "title": "Cold Case Unit",
+          "start": "2026-01-05T03:30:00Z",
+          "end": "2026-01-05T04:30:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "Detectives reopen unsolved cases."
+        },
+        {
+          "id": "true-crime-files-0430",
+          "title": "Forensic Minds",
+          "start": "2026-01-05T04:30:00Z",
+          "end": "2026-01-05T05:30:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "How science cracks impossible cases."
+        },
+        {
+          "id": "true-crime-files-0530",
+          "title": "Killer Instinct",
+          "start": "2026-01-05T05:30:00Z",
+          "end": "2026-01-05T07:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Crime",
+          "description": "Inside the minds of serial offenders. Contains disturbing content."
+        },
+        {
+          "id": "true-crime-files-0700",
+          "title": "Cold Case Unit",
+          "start": "2026-01-05T07:00:00Z",
+          "end": "2026-01-05T08:00:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "Detectives reopen unsolved cases."
+        },
+        {
+          "id": "true-crime-files-0800",
+          "title": "Forensic Minds",
+          "start": "2026-01-05T08:00:00Z",
+          "end": "2026-01-05T09:00:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "How science cracks impossible cases."
+        },
+        {
+          "id": "true-crime-files-0900",
+          "title": "Killer Instinct",
+          "start": "2026-01-05T09:00:00Z",
+          "end": "2026-01-05T10:30:00Z",
+          "rating": "TV-MA",
+          "genre": "Crime",
+          "description": "Inside the minds of serial offenders. Contains disturbing content."
+        },
+        {
+          "id": "true-crime-files-1030",
+          "title": "Cold Case Unit",
+          "start": "2026-01-05T10:30:00Z",
+          "end": "2026-01-05T11:30:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "Detectives reopen unsolved cases."
+        },
+        {
+          "id": "true-crime-files-1130",
+          "title": "Forensic Minds",
+          "start": "2026-01-05T11:30:00Z",
+          "end": "2026-01-05T12:30:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "How science cracks impossible cases."
+        },
+        {
+          "id": "true-crime-files-1230",
+          "title": "Killer Instinct",
+          "start": "2026-01-05T12:30:00Z",
+          "end": "2026-01-05T14:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Crime",
+          "description": "Inside the minds of serial offenders. Contains disturbing content."
+        },
+        {
+          "id": "true-crime-files-1400",
+          "title": "Cold Case Unit",
+          "start": "2026-01-05T14:00:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "Detectives reopen unsolved cases."
+        },
+        {
+          "id": "true-crime-files-1500",
+          "title": "Forensic Minds",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T16:00:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "How science cracks impossible cases."
+        },
+        {
+          "id": "true-crime-files-1600",
+          "title": "Killer Instinct",
+          "start": "2026-01-05T16:00:00Z",
+          "end": "2026-01-05T17:30:00Z",
+          "rating": "TV-MA",
+          "genre": "Crime",
+          "description": "Inside the minds of serial offenders. Contains disturbing content."
+        },
+        {
+          "id": "true-crime-files-1730",
+          "title": "Cold Case Unit",
+          "start": "2026-01-05T17:30:00Z",
+          "end": "2026-01-05T18:30:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "Detectives reopen unsolved cases."
+        },
+        {
+          "id": "true-crime-files-1830",
+          "title": "Forensic Minds",
+          "start": "2026-01-05T18:30:00Z",
+          "end": "2026-01-05T19:30:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "How science cracks impossible cases."
+        },
+        {
+          "id": "true-crime-files-1930",
+          "title": "Killer Instinct",
+          "start": "2026-01-05T19:30:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Crime",
+          "description": "Inside the minds of serial offenders. Contains disturbing content."
+        },
+        {
+          "id": "true-crime-files-2100",
+          "title": "Cold Case Unit",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T22:00:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "Detectives reopen unsolved cases."
+        },
+        {
+          "id": "true-crime-files-2200",
+          "title": "Forensic Minds",
+          "start": "2026-01-05T22:00:00Z",
+          "end": "2026-01-05T23:00:00Z",
+          "rating": "TV-14",
+          "genre": "Crime",
+          "description": "How science cracks impossible cases."
+        },
+        {
+          "id": "true-crime-files-2300",
+          "title": "Killer Instinct",
+          "start": "2026-01-05T23:00:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-MA",
+          "genre": "Crime",
+          "description": "Inside the minds of serial offenders. Contains disturbing content."
+        }
+      ]
+    },
+    {
+      "id": "nature-world",
+      "number": 701,
+      "name": "Nature World",
+      "genre": "Documentary",
+      "logo": "/logos/nature-world.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "nature-world-0000",
+          "title": "Ocean Giants",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T01:00:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Whales, sharks and the deep blue."
+        },
+        {
+          "id": "nature-world-0100",
+          "title": "Savanna Life",
+          "start": "2026-01-05T01:00:00Z",
+          "end": "2026-01-05T02:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Documentary",
+          "description": "Predators and prey on the African plains."
+        },
+        {
+          "id": "nature-world-0200",
+          "title": "Planet Frozen",
+          "start": "2026-01-05T02:00:00Z",
+          "end": "2026-01-05T03:30:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Life at the poles."
+        },
+        {
+          "id": "nature-world-0330",
+          "title": "Ocean Giants",
+          "start": "2026-01-05T03:30:00Z",
+          "end": "2026-01-05T04:30:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Whales, sharks and the deep blue."
+        },
+        {
+          "id": "nature-world-0430",
+          "title": "Savanna Life",
+          "start": "2026-01-05T04:30:00Z",
+          "end": "2026-01-05T05:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Documentary",
+          "description": "Predators and prey on the African plains."
+        },
+        {
+          "id": "nature-world-0530",
+          "title": "Planet Frozen",
+          "start": "2026-01-05T05:30:00Z",
+          "end": "2026-01-05T07:00:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Life at the poles."
+        },
+        {
+          "id": "nature-world-0700",
+          "title": "Ocean Giants",
+          "start": "2026-01-05T07:00:00Z",
+          "end": "2026-01-05T08:00:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Whales, sharks and the deep blue."
+        },
+        {
+          "id": "nature-world-0800",
+          "title": "Savanna Life",
+          "start": "2026-01-05T08:00:00Z",
+          "end": "2026-01-05T09:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Documentary",
+          "description": "Predators and prey on the African plains."
+        },
+        {
+          "id": "nature-world-0900",
+          "title": "Planet Frozen",
+          "start": "2026-01-05T09:00:00Z",
+          "end": "2026-01-05T10:30:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Life at the poles."
+        },
+        {
+          "id": "nature-world-1030",
+          "title": "Ocean Giants",
+          "start": "2026-01-05T10:30:00Z",
+          "end": "2026-01-05T11:30:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Whales, sharks and the deep blue."
+        },
+        {
+          "id": "nature-world-1130",
+          "title": "Savanna Life",
+          "start": "2026-01-05T11:30:00Z",
+          "end": "2026-01-05T12:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Documentary",
+          "description": "Predators and prey on the African plains."
+        },
+        {
+          "id": "nature-world-1230",
+          "title": "Planet Frozen",
+          "start": "2026-01-05T12:30:00Z",
+          "end": "2026-01-05T14:00:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Life at the poles."
+        },
+        {
+          "id": "nature-world-1400",
+          "title": "Ocean Giants",
+          "start": "2026-01-05T14:00:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Whales, sharks and the deep blue."
+        },
+        {
+          "id": "nature-world-1500",
+          "title": "Savanna Life",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T16:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Documentary",
+          "description": "Predators and prey on the African plains."
+        },
+        {
+          "id": "nature-world-1600",
+          "title": "Planet Frozen",
+          "start": "2026-01-05T16:00:00Z",
+          "end": "2026-01-05T17:30:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Life at the poles."
+        },
+        {
+          "id": "nature-world-1730",
+          "title": "Ocean Giants",
+          "start": "2026-01-05T17:30:00Z",
+          "end": "2026-01-05T18:30:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Whales, sharks and the deep blue."
+        },
+        {
+          "id": "nature-world-1830",
+          "title": "Savanna Life",
+          "start": "2026-01-05T18:30:00Z",
+          "end": "2026-01-05T19:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Documentary",
+          "description": "Predators and prey on the African plains."
+        },
+        {
+          "id": "nature-world-1930",
+          "title": "Planet Frozen",
+          "start": "2026-01-05T19:30:00Z",
+          "end": "2026-01-05T21:00:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Life at the poles."
+        },
+        {
+          "id": "nature-world-2100",
+          "title": "Ocean Giants",
+          "start": "2026-01-05T21:00:00Z",
+          "end": "2026-01-05T22:00:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Whales, sharks and the deep blue."
+        },
+        {
+          "id": "nature-world-2200",
+          "title": "Savanna Life",
+          "start": "2026-01-05T22:00:00Z",
+          "end": "2026-01-05T23:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Documentary",
+          "description": "Predators and prey on the African plains."
+        },
+        {
+          "id": "nature-world-2300",
+          "title": "Planet Frozen",
+          "start": "2026-01-05T23:00:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-G",
+          "genre": "Documentary",
+          "description": "Life at the poles."
+        }
+      ]
+    },
+    {
+      "id": "kitchen-heroes",
+      "number": 801,
+      "name": "Kitchen Heroes",
+      "genre": "Lifestyle",
+      "logo": "/logos/kitchen-heroes.png",
+      "language": "en",
+      "programs": [
+        {
+          "id": "kitchen-heroes-0000",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T00:00:00Z",
+          "end": "2026-01-05T00:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-0030",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T00:30:00Z",
+          "end": "2026-01-05T01:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        },
+        {
+          "id": "kitchen-heroes-0130",
+          "title": "Street Food Tour",
+          "start": "2026-01-05T01:30:00Z",
+          "end": "2026-01-05T02:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Lifestyle",
+          "description": "Exploring the world's best street food."
+        },
+        {
+          "id": "kitchen-heroes-0230",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T02:30:00Z",
+          "end": "2026-01-05T03:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-0300",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T03:00:00Z",
+          "end": "2026-01-05T04:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        },
+        {
+          "id": "kitchen-heroes-0400",
+          "title": "Street Food Tour",
+          "start": "2026-01-05T04:00:00Z",
+          "end": "2026-01-05T05:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Lifestyle",
+          "description": "Exploring the world's best street food."
+        },
+        {
+          "id": "kitchen-heroes-0500",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T05:00:00Z",
+          "end": "2026-01-05T05:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-0530",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T05:30:00Z",
+          "end": "2026-01-05T06:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        },
+        {
+          "id": "kitchen-heroes-0630",
+          "title": "Street Food Tour",
+          "start": "2026-01-05T06:30:00Z",
+          "end": "2026-01-05T07:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Lifestyle",
+          "description": "Exploring the world's best street food."
+        },
+        {
+          "id": "kitchen-heroes-0730",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T07:30:00Z",
+          "end": "2026-01-05T08:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-0800",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T08:00:00Z",
+          "end": "2026-01-05T09:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        },
+        {
+          "id": "kitchen-heroes-0900",
+          "title": "Street Food Tour",
+          "start": "2026-01-05T09:00:00Z",
+          "end": "2026-01-05T10:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Lifestyle",
+          "description": "Exploring the world's best street food."
+        },
+        {
+          "id": "kitchen-heroes-1000",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T10:00:00Z",
+          "end": "2026-01-05T10:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-1030",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T10:30:00Z",
+          "end": "2026-01-05T11:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        },
+        {
+          "id": "kitchen-heroes-1130",
+          "title": "Street Food Tour",
+          "start": "2026-01-05T11:30:00Z",
+          "end": "2026-01-05T12:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Lifestyle",
+          "description": "Exploring the world's best street food."
+        },
+        {
+          "id": "kitchen-heroes-1230",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T12:30:00Z",
+          "end": "2026-01-05T13:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-1300",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T13:00:00Z",
+          "end": "2026-01-05T14:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        },
+        {
+          "id": "kitchen-heroes-1400",
+          "title": "Street Food Tour",
+          "start": "2026-01-05T14:00:00Z",
+          "end": "2026-01-05T15:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Lifestyle",
+          "description": "Exploring the world's best street food."
+        },
+        {
+          "id": "kitchen-heroes-1500",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T15:00:00Z",
+          "end": "2026-01-05T15:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-1530",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T15:30:00Z",
+          "end": "2026-01-05T16:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        },
+        {
+          "id": "kitchen-heroes-1630",
+          "title": "Street Food Tour",
+          "start": "2026-01-05T16:30:00Z",
+          "end": "2026-01-05T17:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Lifestyle",
+          "description": "Exploring the world's best street food."
+        },
+        {
+          "id": "kitchen-heroes-1730",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T17:30:00Z",
+          "end": "2026-01-05T18:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-1800",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T18:00:00Z",
+          "end": "2026-01-05T19:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        },
+        {
+          "id": "kitchen-heroes-1900",
+          "title": "Street Food Tour",
+          "start": "2026-01-05T19:00:00Z",
+          "end": "2026-01-05T20:00:00Z",
+          "rating": "TV-PG",
+          "genre": "Lifestyle",
+          "description": "Exploring the world's best street food."
+        },
+        {
+          "id": "kitchen-heroes-2000",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T20:00:00Z",
+          "end": "2026-01-05T20:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-2030",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T20:30:00Z",
+          "end": "2026-01-05T21:30:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        },
+        {
+          "id": "kitchen-heroes-2130",
+          "title": "Street Food Tour",
+          "start": "2026-01-05T21:30:00Z",
+          "end": "2026-01-05T22:30:00Z",
+          "rating": "TV-PG",
+          "genre": "Lifestyle",
+          "description": "Exploring the world's best street food."
+        },
+        {
+          "id": "kitchen-heroes-2230",
+          "title": "30-Minute Meals",
+          "start": "2026-01-05T22:30:00Z",
+          "end": "2026-01-05T23:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Quick dinners for busy weeknights."
+        },
+        {
+          "id": "kitchen-heroes-2300",
+          "title": "Bake-Off Battle",
+          "start": "2026-01-05T23:00:00Z",
+          "end": "2026-01-06T00:00:00Z",
+          "rating": "TV-G",
+          "genre": "Lifestyle",
+          "description": "Amateur bakers compete for the golden whisk."
+        }
+      ]
+    }
+  ]
+}

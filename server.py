@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 from guide.guide import build_guide
-from guide.schedule import load_channels, load_templates
+from guide.epg import load_epg
 from guide.settings import SettingsError, SettingsStore
 
 ROOT = Path(__file__).resolve().parent
@@ -21,8 +21,7 @@ MAX_DAYS_AHEAD = 7
 
 class App:
     def __init__(self, settings_path=ROOT / "settings.json", clock=time.time, log_requests=True):
-        self.channels = load_channels()
-        self.templates = load_templates()
+        self.channels = load_epg()["channels"]
         self.settings = SettingsStore(settings_path)
         self.clock = clock
         self.log_requests = log_requests
@@ -36,7 +35,11 @@ class App:
         hours = _int_param(query, "hours", default=3)
         if start is not None and not now - 86400 <= start <= now + MAX_DAYS_AHEAD * 86400:
             raise ValueError("start is out of range")
-        return build_guide(self.channels, self.templates, self.settings.load(), now, start, hours)
+        return build_guide(self.channels, self.settings.load(), now, start, hours)
+
+
+def _public_channel(channel):
+    return {k: v for k, v in channel.items() if k != "programs"}
 
 
 def _int_param(query, name, default=None):
@@ -58,7 +61,7 @@ def make_handler(app):
                 if url.path == "/api/guide":
                     return self._json(200, app.get_guide(query))
                 if url.path == "/api/channels":
-                    return self._json(200, app.channels)
+                    return self._json(200, [_public_channel(c) for c in app.channels])
                 if url.path == "/api/settings":
                     return self._json(200, app.settings.load())
                 if url.path.startswith("/api/"):

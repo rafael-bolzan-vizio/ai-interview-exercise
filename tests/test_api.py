@@ -6,7 +6,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from guide.schedule import EPOCH
+EPOCH = 1767571200  # 2026-01-05T00:00:00Z, a UTC midnight
 from server import App, create_server
 
 NOW = EPOCH + 400 * 86400 + 19 * 3600 + 10 * 60
@@ -62,10 +62,15 @@ class ApiTest(unittest.TestCase):
         self.assertEqual(self.get_json("/api/guide?hours=abc")[0], 400)
         self.assertEqual(self.get_json(f"/api/guide?start={NOW + 30 * 86400}")[0], 400)
 
-    def test_channels(self):
+    def test_channels_without_programs(self):
         status, channels = self.get_json("/api/channels")
         self.assertEqual(status, 200)
         self.assertEqual(channels[0]["number"], 101)
+        self.assertNotIn("programs", channels[0])
+
+    def test_guide_programs_carry_contract_ids(self):
+        _, g = self.get_json("/api/guide")
+        self.assertTrue(all(p["id"] for c in g["channels"] for p in c["programs"]))
 
     def test_settings_roundtrip(self):
         status, _, _ = self.request("/api/settings", "PUT", {"clock_format": "24h", "utc_offset_hours": 2})

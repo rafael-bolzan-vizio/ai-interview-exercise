@@ -1,6 +1,6 @@
 import unittest
 
-from guide.schedule import EPOCH
+EPOCH = 1767571200  # 2026-01-05T00:00:00Z, a UTC midnight
 from guide.timefmt import floor_to_slot, format_time
 
 HOUR = 3600
