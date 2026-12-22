@@ -9,7 +9,8 @@ EPOCH = 1767571200  # 2026-01-05T00:00:00Z, a UTC midnight
 
 def program(pid, title, offset_h, hours, rating):
     return {"id": pid, "title": title, "rating": rating, "genre": "x", "description": "d",
-            "offset": offset_h * HOUR, "duration": hours * HOUR}
+            "thumbnail": f"/thumbs/{pid}.png", "series_title": title, "season": 2, "episode": 4,
+            "episode_title": "Ep", "year": 2024, "offset": offset_h * HOUR, "duration": hours * HOUR}
 
 
 CHANNELS = [
@@ -64,12 +65,17 @@ class BuildGuideTest(unittest.TestCase):
         self.assertTrue(heist["locked"])
         self.assertEqual(heist["title"], LOCKED_TITLE)
         self.assertEqual(heist["description"], "")
+        self.assertEqual(heist["thumbnail"], "")
+        self.assertEqual(heist["series_title"], "")
+        self.assertEqual((heist["season"], heist["episode"], heist["year"]), (0, 0, 0))
 
     def test_unlocked_program_is_not_redacted(self):
         g = build_guide(CHANNELS, settings(), EPOCH)
         heist = g["channels"][1]["programs"][0]
         self.assertFalse(heist["locked"])
         self.assertEqual(heist["title"], "Heist")
+        self.assertEqual(heist["thumbnail"], "/thumbs/m0.png")
+        self.assertEqual((heist["season"], heist["episode"], heist["episode_title"], heist["year"]), (2, 4, "Ep", 2024))
 
 
 if __name__ == "__main__":

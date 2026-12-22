@@ -12,6 +12,7 @@ from urllib.parse import parse_qs, urlparse
 from guide.guide import build_guide
 from guide.epg import load_epg
 from guide.settings import SettingsError, SettingsStore
+from guide.thumbs import thumbnail_png
 
 ROOT = Path(__file__).resolve().parent
 WEB_DIR = ROOT / "web"
@@ -22,6 +23,7 @@ MAX_DAYS_AHEAD = 7
 class App:
     def __init__(self, settings_path=ROOT / "settings.json", clock=time.time, log_requests=True):
         self.channels = load_epg()["channels"]
+        self.program_ids = {p["id"] for c in self.channels for p in c["programs"]}
         self.settings = SettingsStore(settings_path)
         self.clock = clock
         self.log_requests = log_requests
@@ -66,6 +68,8 @@ def make_handler(app):
                     return self._json(200, app.settings.load())
                 if url.path.startswith("/api/"):
                     return self._json(404, {"error": "not found"})
+                if url.path.startswith("/thumbs/"):
+                    return self._thumb(url.path)
                 return self._static(url.path)
             except ValueError as e:
                 return self._json(400, {"error": str(e)})
@@ -81,6 +85,18 @@ def make_handler(app):
                 return self._json(200, app.settings.update(patch))
             except (ValueError, SettingsError) as e:
                 return self._json(400, {"error": str(e)})
+
+        def _thumb(self, path):
+            program_id = path[len("/thumbs/"):-len(".png")] if path.endswith(".png") else ""
+            if not program_id or program_id not in app.program_ids:
+                return self._json(404, {"error": "not found"})
+            body = thumbnail_png(program_id)
+            self.send_response(200)
+            self.send_header("Content-Type", "image/png")
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "max-age=86400")
+            self.end_headers()
+            self.wfile.write(body)
 
         def _static(self, path):
             target = (WEB_DIR / ("index.html" if path == "/" else path.lstrip("/"))).resolve()

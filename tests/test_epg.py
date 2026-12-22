@@ -49,6 +49,19 @@ class LoadEpgTest(unittest.TestCase):
         self.assertEqual((b["offset"], b["duration"]), (12 * HOUR, 12 * HOUR))
         self.assertEqual(epg["day_start"], DAY0)
 
+    def test_detail_fields_default_when_missing(self):
+        epg = self.load(contract())
+        a = epg["channels"][0]["programs"][0]
+        self.assertEqual((a["thumbnail"], a["series_title"], a["season"], a["episode"], a["episode_title"], a["year"]),
+                         ("", "", 0, 0, "", 0))
+
+    def test_detail_fields_are_kept(self):
+        prog = program("a", 0, 24, thumbnail="/thumbs/a.png", series_title="A", season=3, episode=7, episode_title="X", year=2022)
+        a = self.load(contract(channel(programs=[prog])))["channels"][0]["programs"][0]
+        self.assertEqual((a["season"], a["episode"], a["episode_title"], a["year"]), (3, 7, "X", 2022))
+        window = programs_in_window(self.load(contract(channel(programs=[prog])))["channels"][0], DAY0, DAY0 + HOUR)
+        self.assertEqual(window[0]["thumbnail"], "/thumbs/a.png")
+
     def test_channels_sorted_by_number(self):
         epg = self.load(contract(channel("b", number=202), channel("a", number=101)))
         self.assertEqual([c["id"] for c in epg["channels"]], ["a", "b"])
@@ -68,6 +81,9 @@ class LoadEpgTest(unittest.TestCase):
             "does not start at midnight": contract(channel(programs=[program("a", 1, 24)])),
             "does not cover the day": contract(channel(programs=[program("a", 0, 23)])),
             "no programs": contract(channel(programs=[])),
+            "season not int": contract(channel(programs=[program("a", 0, 24, season="2")])),
+            "season bool": contract(channel(programs=[program("a", 0, 24, season=True)])),
+            "thumbnail not str": contract(channel(programs=[program("a", 0, 24, thumbnail=5)])),
         }
         for name, data in bad.items():
             with self.subTest(name), self.assertRaises(ContractError):

@@ -12,7 +12,10 @@ backend response is simulated by `data/epg.json`, which follows the contract:
           "logo": str, "language": str,
           "programs": [
             {"id": str, "title": str, "start": "<ISO-8601 UTC>", "end": "<ISO-8601 UTC>",
-             "rating": str, "genre": str, "description": str}
+             "rating": str, "genre": str, "description": str,
+             // optional details (defaults applied when missing):
+             "thumbnail": str, "series_title": str, "season": int, "episode": int,
+             "episode_title": str, "year": int}
           ]
         }
       ]
@@ -31,6 +34,7 @@ from pathlib import Path
 DEFAULT_PATH = Path(__file__).resolve().parent.parent / "data" / "epg.json"
 DAY = 86400
 PROGRAM_FIELDS = ("id", "title", "start", "end", "rating", "genre", "description")
+PROGRAM_DETAIL_DEFAULTS = {"thumbnail": "", "series_title": "", "season": 0, "episode": 0, "episode_title": "", "year": 0}
 CHANNEL_FIELDS = ("id", "number", "name", "genre", "programs")
 
 
@@ -79,7 +83,13 @@ def _validate_channel(channel, day_start):
         start, end = parse_iso_utc(p["start"]), parse_iso_utc(p["end"])
         if end <= start:
             raise ContractError(f"program {p['id']} ends before it starts")
-        programs.append({**p, "offset": start - day_start, "duration": end - start})
+        details = {}
+        for field, default in PROGRAM_DETAIL_DEFAULTS.items():
+            value = p.get(field, default)
+            if isinstance(value, bool) or not isinstance(value, type(default)):
+                raise ContractError(f"program {p['id']} field {field!r} must be {type(default).__name__}")
+            details[field] = value
+        programs.append({**p, **details, "offset": start - day_start, "duration": end - start})
 
     programs.sort(key=lambda p: p["offset"])
     if not programs:
@@ -109,11 +119,8 @@ def programs_in_window(channel, start, end):
             p_end = p_start + p["duration"]
             if p_end > start and p_start < end:
                 result.append({
-                    "id": p["id"],
-                    "title": p["title"],
-                    "rating": p["rating"],
-                    "genre": p["genre"],
-                    "description": p["description"],
+                    **{k: p[k] for k in PROGRAM_FIELDS if k not in ("start", "end")},
+                    **{k: p[k] for k in PROGRAM_DETAIL_DEFAULTS},
                     "start": p_start,
                     "end": p_end,
                 })

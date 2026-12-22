@@ -105,6 +105,21 @@ class ApiTest(unittest.TestCase):
         self.assertTrue(mature)
         self.assertTrue(all(p["locked"] for p in mature))
 
+    def test_thumbnail_route(self):
+        status, ctype, body = self.request("/thumbs/freeview-news-0000.png")
+        self.assertEqual(status, 200)
+        self.assertEqual(ctype, "image/png")
+        self.assertTrue(body.startswith(b"\x89PNG"))
+        self.assertEqual(self.request("/thumbs/nope.png")[0], 404)
+        self.assertEqual(self.request("/thumbs/freeview-news-0000.jpg")[0], 404)
+
+    def test_guide_programs_carry_details(self):
+        _, g = self.get_json("/api/guide")
+        p = g["channels"][0]["programs"][0]
+        for field in ("thumbnail", "series_title", "season", "episode", "episode_title", "year"):
+            self.assertIn(field, p)
+        self.assertTrue(p["thumbnail"].startswith("/thumbs/"))
+
     def test_static_files(self):
         status, ctype, body = self.request("/")
         self.assertEqual(status, 200)

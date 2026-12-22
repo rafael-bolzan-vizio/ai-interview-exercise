@@ -230,6 +230,92 @@ function render() {
   $("guide").replaceChildren(grid);
   const focused = document.querySelector(".program.focused");
   if (focused) focused.scrollIntoView({ block: "nearest", inline: "nearest" });
+  renderFocusedProgram();
+}
+
+// ---------- Focused program panel (updates as focus moves, like a TV guide header) ----------
+
+function minutesLeft(p) {
+  return Math.max(0, Math.ceil((p.end - state.guide.now) / 60));
+}
+
+function timeLeftLabel(p) {
+  const mins = minutesLeft(p);
+  return mins >= 60 ? `${Math.floor(mins / 60)} H ${mins % 60} MIN LEFT` : `${mins} MIN LEFT`;
+}
+
+function infoLine(parts) {
+  const line = el("div", "hero-info");
+  parts.filter(Boolean).forEach((part, i) => {
+    if (i > 0) line.append(el("span", "dot", "\u2022"));
+    line.append(typeof part === "string" ? el("span", null, part) : part);
+  });
+  return line;
+}
+
+function renderFocusedProgram() {
+  const panel = $("hero");
+  const p = focusedProgram();
+  const channel = rows()[state.row];
+  panel.classList.toggle("dimmed", state.zone !== "guide" && state.zone !== "details");
+  if (!p || !channel) {
+    panel.classList.add("empty");
+    return;
+  }
+  panel.classList.remove("empty");
+
+  const img = $("hero-img");
+  const fallback = $("hero-thumb-fallback");
+  if (p.locked) {
+    img.classList.add("hidden");
+    fallback.textContent = "\uD83D\uDD12";
+    fallback.className = "hero-thumb-fallback locked";
+  } else if (p.thumbnail) {
+    img.src = p.thumbnail;
+    img.classList.remove("hidden");
+    fallback.textContent = "";
+    fallback.className = "hero-thumb-fallback hidden";
+  } else {
+    img.classList.add("hidden");
+    fallback.textContent = channel.name;
+    fallback.className = "hero-thumb-fallback";
+  }
+
+  $("hero-title").textContent = p.locked ? "Locked content" : (p.series_title || p.title);
+  const episode = $("hero-episode");
+  if (!p.locked && p.season > 0) {
+    episode.textContent = `S${p.season} E${p.episode}${p.episode_title ? `: ${p.episode_title}` : ""}`;
+    episode.classList.remove("hidden");
+  } else if (!p.locked && p.series_title && p.series_title !== p.title) {
+    episode.textContent = p.title;
+    episode.classList.remove("hidden");
+  } else {
+    episode.classList.add("hidden");
+  }
+
+  const rating = el("span", "badge", p.rating);
+  const info = infoLine([
+    `CH ${channel.number}`,
+    `${p.start_label} \u2013 ${p.end_label}`,
+    rating,
+    !p.locked && p.year ? String(p.year) : "",
+    p.airing ? el("span", "live-text", timeLeftLabel(p)) : "",
+  ]);
+  $("hero-info").replaceWith(info);
+  info.id = "hero-info";
+
+  const progress = $("hero-progress");
+  if (p.airing) {
+    const pct = Math.min(100, Math.max(0, ((state.guide.now - p.start) / (p.end - p.start)) * 100));
+    $("hero-bar").style.width = `${pct}%`;
+    progress.classList.remove("hidden");
+  } else {
+    progress.classList.add("hidden");
+  }
+
+  $("hero-description").textContent = p.locked
+    ? "Locked by parental control. Change the maximum rating in Settings to watch this program."
+    : p.description;
 }
 
 function renderTopbar() {
@@ -252,7 +338,8 @@ function openDetails() {
   if (!p) return;
   const channel = rows()[state.row];
   $("details-channel").textContent = `${channel.number}  ${channel.name}`;
-  $("details-title").textContent = p.title;
+  $("details-title").textContent = p.locked ? p.title : (p.series_title && p.series_title !== p.title ? `${p.series_title} \u2014 ${p.title}` : p.title);
+  if (!p.locked && p.season > 0) $("details-title").textContent += ` (S${p.season} E${p.episode}${p.episode_title ? `: ${p.episode_title}` : ""})`;
   $("details-time").textContent = `${p.start_label} – ${p.end_label}`;
   $("details-rating").textContent = p.rating;
   $("details-genre").textContent = p.genre;
