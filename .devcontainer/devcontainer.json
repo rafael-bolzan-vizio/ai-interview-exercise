@@ -1,6 +1,10 @@
 {
-  "name": "ai-interview-exercise",
+  "name": "freeview-tv-guide",
   "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "TV Guide", "onAutoForward": "openBrowser" }
+  },
   "customizations": {
     "vscode": {
       "extensions": ["GitHub.copilot", "GitHub.copilot-chat", "ms-python.python"]

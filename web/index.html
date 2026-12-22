@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FreeView TV Guide</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Free<span>View</span></div>
+    <div class="hints">
+      <span><kbd>&larr;&uarr;&darr;&rarr;</kbd> Navigate</span>
+      <span><kbd>Enter</kbd> Details</span>
+      <span><kbd>F</kbd> Favorite</span>
+      <span><kbd>S</kbd> Settings</span>
+      <span><kbd>Esc</kbd> Back</span>
+    </div>
+    <div class="clock" id="clock">--:--</div>
+  </header>
+
+  <div class="banner hidden" id="banner"></div>
+
+  <main class="guide" id="guide" aria-label="TV guide">
+    <div class="loading">Loading guide&hellip;</div>
+  </main>
+
+  <div class="overlay hidden" id="details" role="dialog" aria-modal="true" aria-labelledby="details-title">
+    <div class="panel">
+      <div class="panel-meta" id="details-channel"></div>
+      <h2 id="details-title"></h2>
+      <div class="panel-meta">
+        <span id="details-time"></span>
+        <span class="badge" id="details-rating"></span>
+        <span class="badge" id="details-genre"></span>
+        <span class="badge live hidden" id="details-airing">ON NOW</span>
+      </div>
+      <p id="details-description"></p>
+      <div class="panel-footer"><kbd>Esc</kbd> Back</div>
+    </div>
+  </div>
+
+  <div class="overlay hidden" id="settings" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <form class="panel settings-panel" id="settings-form">
+      <h2 id="settings-title">Settings</h2>
+
+      <fieldset>
+        <legend>Clock format</legend>
+        <label><input type="radio" name="clock_format" value="12h"> 12-hour</label>
+        <label><input type="radio" name="clock_format" value="24h"> 24-hour</label>
+      </fieldset>
+
+      <label class="field">Time zone (UTC offset)
+        <select name="utc_offset_hours" id="tz-select"></select>
+      </label>
+
+      <label class="field">Parental control &mdash; maximum rating
+        <select name="max_rating">
+          <option value="TV-Y">TV-Y (all children)</option>
+          <option value="TV-G">TV-G (general audience)</option>
+          <option value="TV-PG">TV-PG (parental guidance)</option>
+          <option value="TV-14">TV-14 (14 and older)</option>
+          <option value="TV-MA">TV-MA (no restriction)</option>
+        </select>
+      </label>
+
+      <fieldset>
+        <legend>Favorite channels</legend>
+        <label><input type="checkbox" name="favorites_only"> Show favorites only</label>
+        <div class="favorites" id="favorites-list"></div>
+      </fieldset>
+
+      <div class="error hidden" id="settings-error"></div>
+
+      <div class="panel-footer">
+        <button type="submit">Save</button>
+        <button type="button" id="settings-cancel">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

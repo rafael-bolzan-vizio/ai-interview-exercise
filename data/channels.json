@@ -1,0 +1,14 @@
+[
+  {"id": "freeview-news", "number": 101, "name": "FreeView News", "genre": "News"},
+  {"id": "global-report", "number": 102, "name": "Global Report", "genre": "News"},
+  {"id": "sports-zone", "number": 201, "name": "Sports Zone", "genre": "Sports"},
+  {"id": "extreme-play", "number": 202, "name": "Extreme Play", "genre": "Sports"},
+  {"id": "movie-vault", "number": 301, "name": "Movie Vault", "genre": "Movies"},
+  {"id": "classic-cinema", "number": 302, "name": "Classic Cinema", "genre": "Movies"},
+  {"id": "kids-club", "number": 401, "name": "Kids Club", "genre": "Kids"},
+  {"id": "toon-time", "number": 402, "name": "Toon Time", "genre": "Kids"},
+  {"id": "laugh-track", "number": 501, "name": "Laugh Track", "genre": "Comedy"},
+  {"id": "true-crime-files", "number": 601, "name": "True Crime Files", "genre": "Crime"},
+  {"id": "nature-world", "number": 701, "name": "Nature World", "genre": "Documentary"},
+  {"id": "kitchen-heroes", "number": 801, "name": "Kitchen Heroes", "genre": "Lifestyle"}
+]

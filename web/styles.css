@@ -1,0 +1,160 @@
+:root {
+  --px-per-min: 6px;
+  --channel-col: 220px;
+  --row-height: 72px;
+  --bg: #0b0f1a;
+  --surface: #151b2b;
+  --surface-2: #1e2639;
+  --text: #e8ecf5;
+  --muted: #8a94ad;
+  --accent: #ffb400;
+  --live: #e53950;
+  --locked: #3a2430;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow: hidden;
+}
+
+.hidden { display: none !important; }
+
+kbd {
+  background: var(--surface-2);
+  border: 1px solid #333c55;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 12px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background: linear-gradient(180deg, #121a2e, var(--bg));
+}
+.brand { font-size: 28px; font-weight: 800; letter-spacing: 1px; }
+.brand span { color: var(--accent); }
+.hints { display: flex; gap: 20px; color: var(--muted); font-size: 14px; }
+.clock { font-size: 24px; font-variant-numeric: tabular-nums; }
+
+.banner {
+  margin: 0 32px 8px;
+  padding: 10px 16px;
+  background: #5a1b26;
+  border-radius: 6px;
+}
+
+.guide { padding: 0 32px 32px; height: calc(100vh - 90px); overflow: auto; }
+.loading { color: var(--muted); padding: 40px; }
+
+.grid { position: relative; }
+
+.timeline, .row { display: flex; }
+.timeline { position: sticky; top: 0; z-index: 3; background: var(--bg); height: 40px; }
+.timeline .corner, .row .channel { flex: 0 0 var(--channel-col); }
+.timeline .slots { position: relative; flex: 1; }
+.slot {
+  position: absolute;
+  top: 0;
+  height: 40px;
+  line-height: 40px;
+  padding-left: 8px;
+  color: var(--muted);
+  border-left: 1px solid #2a3248;
+  font-size: 14px;
+}
+
+.row { height: var(--row-height); margin-bottom: 4px; }
+.channel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  background: var(--surface);
+  border-radius: 6px 0 0 6px;
+}
+.channel .number { color: var(--muted); font-variant-numeric: tabular-nums; }
+.channel .name { font-weight: 600; }
+.channel .star { color: var(--accent); }
+.row.focused-row .channel { background: var(--surface-2); }
+
+.programs { position: relative; flex: 1; }
+.program {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  padding: 10px 12px;
+  background: var(--surface);
+  border-left: 2px solid var(--bg);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.program .title { font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+.program .time { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.program.airing { background: #1c2740; }
+.program.locked { background: var(--locked); color: #c99; }
+.program.focused {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+  background: #2a3550;
+  z-index: 2;
+}
+
+.now-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--live);
+  z-index: 4;
+  pointer-events: none;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.panel {
+  width: 640px;
+  max-height: 85vh;
+  overflow: auto;
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 28px 32px;
+}
+.panel h2 { margin: 8px 0 12px; }
+.panel-meta { display: flex; gap: 10px; align-items: center; color: var(--muted); }
+.panel-footer { margin-top: 24px; display: flex; gap: 12px; color: var(--muted); }
+.badge { border: 1px solid #3a4560; border-radius: 4px; padding: 2px 8px; font-size: 12px; }
+.badge.live { background: var(--live); border-color: var(--live); color: white; }
+
+.settings-panel fieldset { border: 1px solid #2a3248; border-radius: 8px; margin: 0 0 16px; padding: 12px 16px; }
+.settings-panel label { display: block; margin: 6px 0; }
+.settings-panel .field { margin-bottom: 16px; }
+.settings-panel select { display: block; margin-top: 6px; padding: 6px; min-width: 260px; }
+.favorites { display: grid; grid-template-columns: 1fr 1fr; margin-top: 8px; }
+.settings-panel button {
+  padding: 8px 20px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #111;
+  font-weight: 700;
+  cursor: pointer;
+}
+.settings-panel button[type="button"] { background: var(--surface-2); color: var(--text); }
+.error { color: #ff8a95; margin-top: 8px; }

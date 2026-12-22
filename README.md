@@ -1,38 +1,81 @@
-# AI-Assisted Debugging Exercise
+# FreeView TV Guide
 
-A small shopping-cart module with failing tests. Your job is to find and fix the bugs.
+A small free-streaming TV guide, similar to a smart-TV live channel guide: a channel/time grid you navigate with the arrow keys, program details, favorites, parental control and display settings.
 
-**Using AI (Copilot, ChatGPT, Claude, etc.) is expected and encouraged.**
+**Using AI tools (Copilot, ChatGPT, Claude, ...) is expected and encouraged.** Please think out loud: tell us what you ask the AI, why, and how you verify its answers.
 
-## Setup
+## Requirements
 
-Click **Code → Codespaces → Create codespace on main**. No local install needed.
+- Python 3.9+ — **no dependencies**, standard library only
+- A web browser
 
-Or run locally with Python 3.9+ (no dependencies).
+Or open it in GitHub Codespaces: **Code → Codespaces → Create codespace on main**.
 
-## Run the tests
+## Run
 
 ```bash
-python -m unittest -v
+python3 server.py
 ```
 
-## Your task (~30 min)
+Open http://localhost:8000.
 
-1. Run the tests and see what fails.
-2. Find the root cause of each failure and fix it in `cart.py`.
-3. All tests must pass. Do not change the existing tests.
-4. Add at least one new test that would have caught one of the bugs.
+| Key | Action |
+|---|---|
+| Arrow keys | Move focus (left/right at the edge scrolls the guide in time) |
+| Enter | Program details |
+| F | Toggle favorite on the focused channel |
+| S | Settings |
+| Esc | Back / close |
 
-## Expected behavior
+Settings are saved to `settings.json` (git-ignored). Delete it to reset to defaults.
 
-- Each call to `add_item` without a `cart` argument starts a **new, empty** cart.
-- Discount codes are **percentages** off the subtotal (`SAVE10` = 10% off).
-- Discount codes are **case-insensitive** (`save10` works like `SAVE10`).
-- Unknown discount codes are ignored.
+## Test
 
-## Talk us through it
+```bash
+python3 -m unittest -v
+```
 
-Please think out loud as you go:
-- What you're asking the AI, and why
-- Whether you trust its answer, and how you verified it
-- The root cause of each bug, in your own words
+## Architecture
+
+```
+server.py               HTTP server: JSON API + static web files
+guide/
+  schedule.py           channel line-up, looping schedule expansion, "airing now"
+  guide.py              builds the guide view model for GET /api/guide
+  timefmt.py            time-slot math and clock formatting (12h/24h, UTC offset)
+  parental.py           rating order and lock decision
+  settings.py           settings defaults, validation, merge and persistence
+data/
+  channels.json         channel line-up
+  schedule.json         per-channel looping schedule template
+web/
+  index.html            page layout, details + settings panels
+  app.js                rendering, focus/navigation, API calls
+  styles.css            TV-style look
+tests/                  unittest suites (logic + HTTP API)
+```
+
+### Data flow
+
+1. The browser calls `GET /api/guide?start=<epoch>&hours=3`.
+2. `guide.build_guide` expands each channel's schedule for that window, applies the user's settings (time format, time zone, parental lock, favorites filter) and returns ready-to-render rows.
+3. `web/app.js` draws the grid and handles navigation. Settings changes are sent with `PUT /api/settings` and the guide is reloaded.
+
+### API
+
+| Method | Path | Description |
+|---|---|---|
+| GET | `/api/guide?start=&hours=` | Guide window. `start` = epoch seconds (defaults to the current half hour), `hours` = 1-6 (default 3) |
+| GET | `/api/channels` | Channel line-up |
+| GET | `/api/settings` | Current settings |
+| PUT | `/api/settings` | Partial update, e.g. `{"clock_format": "24h"}`. Returns the full settings, or `400` with `{"error": ...}` |
+
+### Settings
+
+| Key | Values |
+|---|---|
+| `clock_format` | `"12h"` or `"24h"` |
+| `utc_offset_hours` | -12 to 14, in 0.5 steps |
+| `max_rating` | `TV-Y`, `TV-G`, `TV-PG`, `TV-14`, `TV-MA` (programs above it are locked) |
+| `favorites` | list of channel ids |
+| `favorites_only` | `true` / `false` |
